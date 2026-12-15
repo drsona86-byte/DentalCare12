@@ -2022,7 +2022,7 @@
     // নিচের কোটেশনের ভেতরে আপনার Google Apps Script Web App URL পেস্ট করুন:
     // উদাহরণ: const GOOGLE_SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycb.../exec";
     // =========================================================================
-    const GOOGLE_SCRIPT_WEBAPP_URL = "";
+    const GOOGLE_SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbxkceIDfNScMlmt0z-U1IXl5ylmsBolbRrGLykBLaNojGE7XxsDbvaWjhGijXZvNYiLOg/exec";
 
     document.getElementById('year').innerText = new Date().getFullYear();
 
@@ -2037,10 +2037,10 @@
       const txt = document.getElementById('status-text');
       if (hour >= 16 && hour < 21) {
         dot.classList.remove('closed');
-        txt.innerText = "Chamber Open Now (4 PM - 9 PM)";
+        txt.innerText = "Chamber Open Now (10 AM - 9 PM)";
       } else {
         dot.classList.add('closed');
-        txt.innerText = "Chamber Closed (Opens at 4:00 PM)";
+        txt.innerText = "Chamber Closed (Opens at 10:00 AM)";
       }
     }
     updateChamberLiveStatus();
