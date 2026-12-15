@@ -1,0 +1,3287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Care & Cure Center | Dental Clinic in Shiromoni Bazar, Khulna</title>
+  <!-- Google Fonts: Hind Siliguri & Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Dental Care & Cure Center — Trusted dental clinic in Shiromoni Bazar, Khanjahan Ali, Khulna with 14+ years of clinical experience, Digital RVG X-Ray, painless Root Canal (RCT), scaling, crowns, braces & pediatric dentistry. Call 01810338833.">
+  <meta name="keywords" content="Dental Care & Cure Center, dental clinic in Khulna, dentist in Shiromoni Bazar, root canal treatment Khulna, scaling filling Khulna, braces crown Khulna, ডেন্টাল ক্লিনিক খুলনা, দাঁত শিরশির চিকিৎসা">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Dental Care & Cure Center">
+  <meta name="geo.region" content="BD-C">
+  <meta name="geo.placename" content="Shiromoni Bazar, Khanjahan Ali, Khulna">
+
+  <!-- Open Graph / Social Sharing Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dental Care & Cure Center | Dental Clinic in Shiromoni Bazar, Khulna">
+  <meta property="og:description" content="14+ years of trusted dental care in Shiromoni Bazar, Khanjahan Ali, Khulna. Digital RVG, Root Canal, Scaling, Crowns & Braces. Call: 01810338833.">
+  <meta property="og:image" content="https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=900">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Structured Data (Schema.org Dentist / MedicalClinic JSON-LD) -->
+  <script type="application/ld+json" id="clinic-schema-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Dental Care & Cure Center",
+    "description": "Trusted dental clinic in Shiromoni Bazar, Khanjahan Ali, Khulna offering conservative dentistry, endodontics, operative dentistry, prosthodontics, periodontology, orthodontics, pediatric dentistry, and oral surgery.",
+    "telephone": "+8801810338833",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shiromoni Bazar, Khanjahan Ali",
+      "addressLocality": "Khulna",
+      "addressRegion": "Khulna Division",
+      "addressCountry": "BD"
+    },
+    "areaServed": [
+      "Shiromoni Bazar",
+      "Khanjahan Ali",
+      "Khulna"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "16:00",
+        "closes": "21:00"
+      }
+    ],
+    "medicalSpecialty": [
+      "Conservative Dentistry",
+      "Endodontics",
+      "Operative Dentistry",
+      "Prosthodontics",
+      "Periodontology",
+      "Orthodontics",
+      "Pediatric Dentistry",
+      "Oral Surgery"
+    ]
+  }
+  </script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    :root {
+      --primary: #0b4f9f;      /* Royal Blue */
+      --primary-dark: #073670;
+      --accent: #00b4d8;       /* Light Cyan */
+      --bg-light: #f4f8fc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* === Live Status Top Banner / Notice Ticker === */
+    .top-notice-bar {
+      background: linear-gradient(90deg, #073670, #0b4f9f, #0284c7);
+      color: #ffffff;
+      font-size: 0.86rem;
+      padding: 6px 15px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1001;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.16);
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 8px #4ade80;
+    }
+
+    .status-dot.closed {
+      background: #f87171;
+      box-shadow: 0 0 8px #f87171;
+    }
+
+    /* === Header & Navigation === */
+    header {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+      position: fixed;
+      width: 100%;
+      top: 32px;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1260px;
+      margin: auto;
+      padding: 11px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .logo i {
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover { color: var(--primary); }
+
+    .btn-appointment {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--white) !important;
+      padding: 9px 19px;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(11, 79, 159, 0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-appointment:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(11, 79, 159, 0.4);
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.6rem;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* === Hero Slider === */
+    .hero-slider {
+      margin-top: 94px;
+      position: relative;
+      width: 100%;
+      height: 540px;
+      overflow: hidden;
+      background: #07254a;
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 1s ease-in-out, transform 6s ease;
+      transform: scale(1.05);
+    }
+
+    .slide.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.46);
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: var(--white);
+      width: 92%;
+      max-width: 860px;
+      z-index: 2;
+    }
+
+    .experience-badge {
+      display: inline-block;
+      background: rgba(0, 180, 216, 0.25);
+      border: 1px solid var(--accent);
+      color: #e0f7fa;
+      padding: 6px 18px;
+      border-radius: 30px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      line-height: 1.25;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      margin-bottom: 24px;
+      color: #e2e8f0;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.25);
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      cursor: pointer;
+      font-size: 1.2rem;
+      border-radius: 50%;
+      z-index: 3;
+      transition: 0.3s;
+    }
+
+    .slider-btn:hover { background: var(--primary); }
+    .prev-btn { left: 20px; }
+    .next-btn { right: 20px; }
+
+    .slider-dots {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 3;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .dot.active {
+      background: var(--accent);
+      width: 28px;
+      border-radius: 10px;
+    }
+
+    /* === Live Stats Bar === */
+    .stats-strip {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: var(--white);
+      padding: 28px 20px;
+    }
+
+    .stats-grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-size: 2rem;
+      color: var(--accent);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .stat-box p {
+      font-size: 0.92rem;
+      color: #e0f2fe;
+      margin-top: 4px;
+    }
+
+    /* === Sections Common === */
+    section { padding: 72px 20px; }
+
+    .container {
+      max-width: 1240px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-title h2 {
+      font-size: 2.1rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto 12px;
+    }
+
+    .section-title .underline {
+      width: 75px;
+      height: 4px;
+      background: var(--accent);
+      margin: auto;
+      border-radius: 2px;
+    }
+
+    /* === About Us === */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 15px 30px rgba(11, 79, 159, 0.15);
+    }
+
+    .about-legacy-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e0f2fe;
+      color: var(--primary);
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+    }
+
+    .about-text h3 {
+      font-size: 1.7rem;
+      color: var(--primary-dark);
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-size: 1.02rem;
+    }
+
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 15px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+    }
+
+    .feature-item i {
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    /* === Clinical Departments Section (8 Main Divisions + Sub-Departments Inside) === */
+    .departments-section { background: var(--bg-light); }
+
+    .dept-search-bar {
+      max-width: 520px;
+      margin: 0 auto 22px;
+      position: relative;
+    }
+
+    .dept-search-bar input {
+      width: 100%;
+      padding: 12px 18px 12px 44px;
+      border-radius: 50px;
+      border: 2px solid #cbd5e1;
+      font-size: 0.96rem;
+      font-family: inherit;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .dept-search-bar input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 4px 14px rgba(11, 79, 159, 0.12);
+    }
+
+    .dept-search-bar i {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--primary);
+    }
+
+    .dept-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .dept-tab-btn {
+      background: var(--white);
+      color: var(--primary);
+      border: 2px solid #cbd5e1;
+      padding: 9px 17px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-family: inherit;
+    }
+
+    .dept-tab-btn:hover {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+
+    .dept-tab-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(11, 79, 159, 0.28);
+    }
+
+    .dept-display-card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      border-top: 5px solid var(--primary);
+    }
+
+    .dept-header-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .dept-title-area h3 {
+      font-size: 1.7rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .dept-title-area .dept-tagline {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    /* Sub-departments inside each Main Department */
+    .subdept-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .subdept-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .subdept-header h4 {
+      font-size: 1.08rem;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subdept-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .subdept-pill {
+      background: #ffffff;
+      color: var(--primary-dark);
+      border: 1px solid #cbd5e1;
+      padding: 6px 14px;
+      border-radius: 25px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+
+    .subdept-pill.active, .subdept-pill:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .subdept-active-detail {
+      background: #ffffff;
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.93rem;
+      color: var(--text-dark);
+    }
+
+    .dept-body-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+
+    .dept-overview h4, .dept-procedures h4 {
+      font-size: 1.1rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dept-overview p {
+      color: var(--text-muted);
+      font-size: 0.97rem;
+      text-align: justify;
+    }
+
+    .procedure-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .procedure-list li {
+      background: #f8fafc;
+      padding: 8px 13px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+      font-size: 0.91rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .procedure-list li i { color: var(--primary); }
+
+    /* Compact Department Photos Row (Clean & Not Oversized) */
+    .dept-gallery-title {
+      font-size: 1.08rem;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dept-photos-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .dept-photo-item {
+      position: relative;
+      height: 128px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+      background: #e2e8f0;
+      cursor: pointer;
+    }
+
+    .dept-photo-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .dept-photo-item:hover img { transform: scale(1.06); }
+
+    .dept-photo-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(7, 54, 112, 0.92));
+      color: #fff;
+      font-size: 0.74rem;
+      padding: 16px 8px 6px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* === Blog Section === */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 26px;
+    }
+
+    .blog-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 32px rgba(11, 79, 159, 0.14);
+    }
+
+    .blog-img-wrap {
+      position: relative;
+      height: 205px;
+      overflow: hidden;
+      background: #e2e8f0;
+    }
+
+    .blog-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .blog-card:hover .blog-img-wrap img { transform: scale(1.07); }
+
+    .blog-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--primary);
+      color: var(--white);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .blog-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .blog-body h3 {
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      line-height: 1.42;
+    }
+
+    .blog-body p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .read-more-btn {
+      background: #eff6ff;
+      color: var(--primary);
+      border: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: 0.3s;
+      font-family: inherit;
+    }
+
+    .read-more-btn:hover {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    /* === Gallery with Lightbox & Department Filter === */
+    .gallery-section { background: var(--bg-light); }
+
+    .gallery-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .gallery-filter-btn {
+      background: #fff;
+      color: var(--primary-dark);
+      border: 1px solid #cbd5e1;
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.25s;
+    }
+
+    .gallery-filter-btn.active, .gallery-filter-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      height: 165px;
+      box-shadow: 0 5px 14px rgba(0,0,0,0.08);
+      background: #e2e8f0;
+      cursor: pointer;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-card:hover img { transform: scale(1.07); }
+
+    .gallery-card-tag {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(6, 40, 84, 0.92));
+      color: #fff;
+      padding: 20px 10px 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    /* === Appointment Section === */
+    .appointment-section {
+      background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%);
+    }
+
+    .appointment-wrapper {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 35px;
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(11, 79, 159, 0.12);
+    }
+
+    .appointment-info-panel {
+      background: linear-gradient(160deg, var(--primary-dark), var(--primary));
+      color: var(--white);
+      padding: 36px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .appointment-info-panel h3 {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+    }
+
+    .appointment-info-panel p {
+      color: #dbeafe;
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+    }
+
+    .app-highlight-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-bottom: 24px;
+    }
+
+    .app-highlight-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.93rem;
+    }
+
+    .app-highlight-list li i {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-top: 3px;
+    }
+
+    .data-destination-box {
+      background: rgba(255, 255, 255, 0.14);
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+
+    .appointment-form-panel { padding: 36px 32px; }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* === Contact & Social Media (4 Cards Side-by-Side on Desktop) === */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--bg-light);
+      padding: 22px 16px;
+      border-radius: 14px;
+      text-align: center;
+      border-bottom: 4px solid var(--primary);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    .contact-card:hover { transform: translateY(-4px); }
+
+    .contact-card > i {
+      font-size: 1.85rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .contact-card h4 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    .contact-card p {
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .contact-card a.phone-link {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+
+    .social-buttons-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social-icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white) !important;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .social-icon-btn:hover { transform: translateY(-4px) scale(1.06); }
+
+    .bg-whatsapp { background: #25D366; }
+    .bg-facebook { background: #1877F2; }
+    .bg-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+
+    /* === Floating WhatsApp Button === */
+    .floating-wa-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      font-size: 1.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .floating-wa-btn:hover { transform: scale(1.1); }
+
+    /* === Footer (4 Patient Reviews + Google Review Link) === */
+    footer {
+      background: #062854;
+      color: var(--white);
+      padding: 60px 20px 30px;
+    }
+
+    .footer-reviews-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .footer-reviews-header h3 {
+      font-size: 1.8rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .footer-reviews-header p {
+      color: #bae6fd;
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+    }
+
+    .google-review-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: #062854;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: 0.25s;
+    }
+
+    .google-review-cta:hover {
+      background: #e0f2fe;
+      transform: translateY(-2px);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+
+    .review-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 20px 18px;
+      backdrop-filter: blur(6px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-stars {
+      color: #facc15;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      font-style: italic;
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 10px;
+    }
+
+    .reviewer-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #062854;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .reviewer-name {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--white);
+    }
+
+    .reviewer-tag {
+      font-size: 0.76rem;
+      color: #93c5fd;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 25px;
+      text-align: center;
+    }
+
+    .footer-social-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 15px;
+    }
+
+    .admin-trigger {
+      display: inline-block;
+      margin-top: 12px;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-decoration: underline;
+      background: transparent;
+      border: none;
+      font-family: inherit;
+    }
+
+    .admin-trigger:hover { color: var(--accent); }
+
+    /* === Modals === */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.8);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+    }
+
+    .modal-content {
+      background: var(--white);
+      width: 100%;
+      max-width: 860px;
+      max-height: 92vh;
+      overflow-y: auto;
+      border-radius: 16px;
+      padding: 28px;
+      position: relative;
+      color: var(--text-dark);
+    }
+
+    .login-box-content {
+      max-width: 460px;
+      padding: 30px 26px;
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 1.7rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      background: none;
+      border: none;
+    }
+
+    .admin-nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 10px;
+    }
+
+    .admin-tab-pill {
+      background: #f1f5f9;
+      color: var(--text-dark);
+      border: none;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .admin-tab-pill.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .admin-tab-pane { display: none; }
+    .admin-tab-pane.active { display: block; }
+
+    .form-group { margin-bottom: 14px; }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+      font-size: 0.92rem;
+    }
+
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    .admin-section-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .admin-section-box h4 {
+      color: var(--primary);
+      margin-bottom: 12px;
+      font-size: 1.04rem;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+
+    .btn-save {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      font-family: inherit;
+    }
+
+    .btn-save:hover { background: var(--primary-dark); }
+
+    .btn-sub-action {
+      background: #0284c7;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-right: 8px;
+      margin-top: 5px;
+      font-family: inherit;
+    }
+
+    .btn-danger-small {
+      background: #dc2626;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-top: 5px;
+      font-family: inherit;
+    }
+
+    .login-error-msg {
+      color: #b91c1c;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+      display: none;
+    }
+
+    .app-table-wrap { overflow-x: auto; }
+    .app-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    .app-table th, .app-table td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    .app-table th {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    @media (max-width: 1024px) {
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 992px) {
+      .dept-body-grid { grid-template-columns: 1fr; }
+      .dept-photos-grid { grid-template-columns: repeat(2, 1fr); }
+      .appointment-wrapper { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .top-notice-bar { font-size: 0.78rem; padding: 5px 10px; }
+      header { top: 44px; }
+      .hero-slider { margin-top: 106px; height: 460px; }
+      .menu-toggle { display: block; }
+      
+      .nav-links {
+        position: absolute;
+        top: 62px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        display: none;
+      }
+
+      .nav-links.show { display: flex; }
+      .hero-content h1 { font-size: 1.75rem; }
+      .about-grid { grid-template-columns: 1fr; }
+      .features-list { grid-template-columns: 1fr; }
+      .dept-display-card { padding: 20px; }
+      .dept-photos-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .dept-photo-item { height: 112px; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .form-row-2 { grid-template-columns: 1fr; }
+      .appointment-form-panel, .appointment-info-panel { padding: 25px 20px; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Live Notice & Open/Closed Status Bar -->
+  <div class="top-notice-bar">
+    <span class="status-pill" id="chamber-live-status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Checking Chamber Status...</span>
+    </span>
+    <span id="live-notice-banner">📢 প্রতিদিন বিকাল ৪:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833</span>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-tooth"></i>
+        <span id="nav-chamber-name">Dental Care & Cure Center</span>
+      </a>
+      
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+        <li><a href="#departments" onclick="closeMenu()">Departments</a></li>
+        <li><a href="#blog" onclick="closeMenu()">Blog</a></li>
+        <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        <li>
+          <a href="#appointment-section" onclick="closeMenu()" class="btn-appointment">
+            <i class="fa-regular fa-calendar-check"></i> Appointment
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Slider -->
+  <section id="home" class="hero-slider" style="padding:0;">
+    <div id="slider-container"></div>
+    
+    <div class="hero-content">
+      <div class="experience-badge">
+        <i class="fa-solid fa-award"></i> Serving Shiromoni Bazar with Excellence for Over 14 Years
+      </div>
+      <h1 id="hero-title">Trusted Center for Modern & Painless Dental Care</h1>
+      <p id="hero-subtitle">Equipped with Digital RVG X-Ray, Portable Imaging & Advanced Clinical Protocols — এখানে দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে বিশ্বস্ততার সাথে চিকিৎসা সেবা দিয়ে যাচ্ছে।</p>
+      <a href="#appointment-section" class="btn-appointment" style="font-size: 1.05rem; padding: 13px 30px;">
+        <i class="fa-regular fa-calendar-check"></i> Book Online Appointment
+      </a>
+    </div>
+
+    <button class="slider-btn prev-btn" onclick="moveSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-btn next-btn" onclick="moveSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="slider-dots" id="slider-dots"></div>
+  </section>
+
+  <!-- Dynamic Stats Bar -->
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h3 id="stat-years">14+</h3>
+        <p>Years of Clinical Experience</p>
+      </div>
+      <div class="stat-box">
+        <h3 id="stat-patients">15,000+</h3>
+        <p>Happy & Treated Patients</p>
+      </div>
+      <div class="stat-box">
+        <h3 id="stat-depts">8</h3>
+        <p>Main Dental Divisions</p>
+      </div>
+      <div class="stat-box">
+        <h3>100%</h3>
+        <p>Digital RVG & Autoclave Safety</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Us -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Us</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-img">
+          <img id="about-image" src="https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dental Care & Cure Center clinic chair and equipment in Shiromoni Bazar, Khulna">
+        </div>
+        <div class="about-text">
+          <div class="about-legacy-tag">
+            <i class="fa-solid fa-shield-heart"></i> এখানে দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে চিকিৎসা সেবা দিয়ে যাচ্ছে
+          </div>
+          <h3 id="about-heading">Welcome to Dental Care & Cure Center</h3>
+          <p id="about-desc">
+            Located at Shiromoni Bazar, Khanjahan Ali, Khulna, Dental Care & Cure Center has been proudly serving the community with dedication, clinical excellence, and compassionate care for over 14 years. Our clinic combines strict sterilization protocols with modern diagnostic technologies—including Digital RVG and Portable X-Ray systems—to deliver accurate, painless, and long-lasting dental treatments across our 8 specialized dental departments.
+          </p>
+          <div class="features-list">
+            <div class="feature-item"><i class="fa-solid fa-circle-check"></i> 14+ Years of Clinical Trust</div>
+            <div class="feature-item"><i class="fa-solid fa-circle-check"></i> Digital RVG & Portable X-Ray</div>
+            <div class="feature-item"><i class="fa-solid fa-circle-check"></i> Painless Single/Multi-Visit RCT</div>
+            <div class="feature-item"><i class="fa-solid fa-circle-check"></i> 100% Autoclave Sterilization</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 Main Clinical Departments (with Sub-Departments Inside Each) -->
+  <section id="departments" class="departments-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our 8 Specialized Dental Departments</h2>
+        <p>৮টি মূল বিভাগের যেকোনোটিতে ক্লিক করুন — ভেতরে সংশ্লিষ্ট সাব-বিভাগ, চিকিৎসা তালিকা ও কাজের ছবি সাজানো আছে।</p>
+        <div class="underline"></div>
+      </div>
+
+      <!-- Instant Treatment / Department Search -->
+      <div class="dept-search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="deptSearchInput" onkeyup="filterDepartmentsBySearch()" placeholder="মূল বিভাগ, সাব-বিভাগ বা চিকিৎসা খুঁজুন (যেমন: Root Canal, Scaling, Braces, Crown)...">
+      </div>
+
+      <div class="dept-tabs" id="dept-tabs-container"></div>
+      <div class="dept-display-card" id="dept-display-container"></div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-title">
+        <h2>Dental & Gum Health Awareness Blog</h2>
+        <p>দাঁত শিরশির, মাড়ির সুস্থতা, রুট ক্যানেল ও মুখের যত্নে সচেতনতামূলক বিশেষ স্বাস্থ্য ব্লগ।</p>
+        <div class="underline"></div>
+      </div>
+
+      <div class="blog-grid" id="blog-container"></div>
+    </div>
+  </section>
+
+  <!-- Department-Wise Compact Gallery -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Department-Wise Gallery</h2>
+        <p>৮টি মূল বিভাগ অনুযায়ী কাজের ছবি দেখুন — ছবিগুলো কমপ্যাক্ট আকারে সাজানো হয়েছে এবং ক্লিক করলে বড় করে দেখা যাবে।</p>
+        <div class="underline"></div>
+      </div>
+      <div class="gallery-filter-bar" id="gallery-filter-bar"></div>
+      <div class="gallery-grid" id="gallery-container"></div>
+    </div>
+  </section>
+
+  <!-- Direct Online Appointment Booking Form Section -->
+  <section id="appointment-section" class="appointment-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Book Online Appointment</h2>
+        <p>Fill out the form below to book your chamber serial.</p>
+        <div class="underline"></div>
+      </div>
+
+      <div class="appointment-wrapper">
+        <div class="appointment-info-panel">
+          <div>
+            <h3>Easy & Fast Serial Booking</h3>
+            <p>Submit your details and preferred date. Your serial will be recorded directly in our chamber register.</p>
+            <ul class="app-highlight-list">
+              <li>
+                <i class="fa-solid fa-clock"></i>
+                <div><strong>Chamber Hours:</strong><br><span id="app-panel-hours">Everyday 4:00 PM – 9:00 PM</span></div>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone-volume"></i>
+                <div><strong>Emergency Helpline:</strong><br><span id="app-panel-phone">01810338833</span> (Call / WhatsApp)</div>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <div><strong>Location:</strong><br><span id="app-panel-address">Shiromoni Bazar, Khanjahan Ali, Khulna</span></div>
+              </li>
+            </ul>
+          </div>
+
+
+        </div>
+
+        <div class="appointment-form-panel">
+          <form id="bookingForm" onsubmit="handleAppointmentSubmit(event)">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Patient Full Name (রোগীর নাম) *</label>
+                <input type="text" id="app-name" required placeholder="Enter patient name">
+              </div>
+              <div class="form-group">
+                <label>Mobile Number (মোবাইল নম্বর) *</label>
+                <input type="tel" id="app-phone" required placeholder="01XXXXXXXXX">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Age (বয়স) *</label>
+                <input type="number" id="app-age" required min="1" max="120" placeholder="e.g. 28">
+              </div>
+              <div class="form-group">
+                <label>Gender (লিঙ্গ)</label>
+                <select id="app-gender">
+                  <option value="Male">Male (পুরুষ)</option>
+                  <option value="Female">Female (মহিলা)</option>
+                  <option value="Child">Child (শিশু)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Select Department / Treatment (কোন বিভাগের চিকিৎসা প্রয়োজন) *</label>
+              <select id="app-dept" required></select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Preferred Date (তারিখ) *</label>
+                <input type="date" id="app-date" required>
+              </div>
+              <div class="form-group">
+                <label>Preferred Time Slot (সময়)</label>
+                <select id="app-time">
+                  <option value="Afternoon (4:00 PM - 6:00 PM)">Afternoon (4:00 PM - 6:00 PM)</option>
+                  <option value="Evening (6:00 PM - 8:00 PM)">Evening (6:00 PM - 8:00 PM)</option>
+                  <option value="Night (8:00 PM - 9:00 PM)">Night (8:00 PM - 9:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Brief Description of Dental Problem (সমস্যার বিবরণ - ঐচ্ছিক)</label>
+              <textarea id="app-notes" rows="2" placeholder="Describe toothache, sensitivity, gum bleeding, swelling, etc."></textarea>
+            </div>
+
+            <button type="submit" id="appSubmitBtn" class="btn-appointment" style="width:100%; justify-content:center; padding:14px; font-size:1.05rem;">
+              <i class="fa-solid fa-paper-plane"></i> Confirm Appointment Booking
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Social Media Links -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact & Social Media</h2>
+        <div class="underline"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h4>Chamber Address</h4>
+          <p id="contact-address">Shiromoni Bazar, Khanjahan Ali, Khulna (শিরোমনি বাজার, খানজাহান আলী, খুলনা)</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-phone-volume"></i>
+          <h4>Serial & Helpline</h4>
+          <p><a id="contact-phone-link" class="phone-link" href="tel:01810338833"><span id="contact-phone">01810338833</span></a></p>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">Direct Call for Appointment</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-clock"></i>
+          <h4>Visiting Hours</h4>
+          <p id="contact-hours">Everyday: 4:00 PM – 9:00 PM (প্রতিদিন বিকাল ৪:০০ টা - রাত ৯:০০ টা)</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-share-nodes"></i>
+          <h4>Connect With Us</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Message us on WhatsApp, Facebook & Instagram</p>
+          <div class="social-buttons-row">
+            <a id="social-wa" href="https://wa.me/8801810338833" target="_blank" class="social-icon-btn bg-whatsapp" title="Chat on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a id="social-fb" href="https://www.facebook.com" target="_blank" class="social-icon-btn bg-facebook" title="Visit Facebook Page">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a id="social-ig" href="https://www.instagram.com" target="_blank" class="social-icon-btn bg-instagram" title="Follow on Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Quick Chat Button -->
+  <a id="floating-wa" href="https://wa.me/8801810338833" target="_blank" class="floating-wa-btn" title="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Footer (4 Patient Reviews + Google Review Link) -->
+  <footer>
+    <div class="container">
+      <div class="footer-reviews-header">
+        <h3><i class="fa-solid fa-star" style="color:#facc15;"></i> Patient & Google Reviews (রোগীদের মতামত)</h3>
+        <p>Trusted by thousands of families in Shiromoni Bazar & Khulna for over 14 years</p>
+        <a id="google-review-link-btn" href="https://www.google.com/maps" target="_blank" class="google-review-cta">
+          <i class="fa-brands fa-google" style="color:#ea4335;"></i> View / Write Google Review
+        </a>
+      </div>
+
+      <div class="reviews-grid" id="footer-reviews-container"></div>
+
+      <div class="footer-bottom">
+        <div class="footer-social-links">
+          <a id="footer-wa" href="https://wa.me/8801810338833" target="_blank" class="social-icon-btn bg-whatsapp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a id="footer-fb" href="https://www.facebook.com" target="_blank" class="social-icon-btn bg-facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a id="footer-ig" href="https://www.instagram.com" target="_blank" class="social-icon-btn bg-instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p>&copy; <span id="year"></span> <span id="footer-name">Dental Care & Cure Center</span> — Shiromoni Bazar, Khulna. All Rights Reserved.</p>
+        <p style="font-size: 0.9rem; color: #cbd5e1; margin-top: 5px;">দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে চিকিৎসা সেবা দিয়ে যাচ্ছে | যোগাযোগ: 01810338833</p>
+        <button type="button" class="admin-trigger" onclick="openLoginModal()"><i class="fa-solid fa-lock"></i> Admin Login</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Image Lightbox Modal -->
+  <div class="modal" id="lightboxModal" onclick="closeLightbox()">
+    <div style="position:relative; max-width:92vw; max-height:90vh; text-align:center;">
+      <button type="button" class="close-modal" style="color:#fff; top:-35px; right:0;" onclick="closeLightbox()">&times;</button>
+      <img id="lightbox-img" src="" alt="Preview" style="max-width:90vw; max-height:80vh; border-radius:12px; box-shadow:0 10px 35px rgba(0,0,0,0.6);">
+      <div id="lightbox-caption" style="color:#fff; margin-top:10px; font-weight:600; font-size:0.95rem;"></div>
+    </div>
+  </div>
+
+  <!-- Blog Full Article Reader Modal -->
+  <div class="modal" id="blogModal">
+    <div class="modal-content">
+      <button type="button" class="close-modal" onclick="closeBlogModal()">&times;</button>
+      <img id="modal-blog-img" src="" alt="Blog Cover" style="width:100%; height:240px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+      <span id="modal-blog-cat" style="background:#e0f2fe; color:var(--primary); padding:4px 12px; border-radius:20px; font-size:0.82rem; font-weight:600;"></span>
+      <h2 id="modal-blog-title" style="color:var(--primary-dark); margin:12px 0;"></h2>
+      <div id="modal-blog-content" style="color:var(--text-dark); font-size:0.98rem; line-height:1.75; white-space:pre-line;"></div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal (Email + Password Entered Twice) -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content login-box-content">
+      <button type="button" class="close-modal" onclick="closeLoginModal()">&times;</button>
+      <div style="text-align:center; margin-bottom:16px;">
+        <div style="width:54px; height:54px; border-radius:50%; background:#e0f2fe; color:var(--primary); display:inline-flex; align-items:center; justify-content:center; font-size:1.5rem; margin-bottom:10px;">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <h2 style="color:var(--primary-dark); font-size:1.45rem;">Admin Security Login</h2>
+        <p style="color:var(--text-muted); font-size:0.86rem;">ইমেইল ও পাসওয়ার্ড ২ বার দিয়ে লগইন করুন</p>
+      </div>
+
+      <div id="loginErrorBox" class="login-error-msg"></div>
+
+      <form id="adminLoginForm" onsubmit="verifyAdminLogin(event)">
+        <div class="form-group">
+          <label><i class="fa-solid fa-envelope"></i> Admin Email (মেইল):</label>
+          <input type="email" id="login-email" required placeholder="admin@dentalcare.com">
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-key"></i> Password — 1st Entry (পাসওয়ার্ড - ১ম বার):</label>
+          <input type="password" id="login-pass1" required placeholder="Enter password">
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-key"></i> Confirm Password — 2nd Entry (পাসওয়ার্ড - ২য় বার):</label>
+          <input type="password" id="login-pass2" required placeholder="Re-enter same password">
+        </div>
+
+        <button type="submit" class="btn-save">
+          <i class="fa-solid fa-right-to-bracket"></i> Verify & Open Admin Panel
+        </button>
+      </form>
+
+      <div style="margin-top:14px; padding-top:12px; border-top:1px dashed #cbd5e1; text-align:center;">
+        <p style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">
+          Default Mail: <strong>admin@dentalcare.com</strong> | Default Pass: <strong>admin123</strong>
+        </p>
+        <button type="button" onclick="fillDemoCredentials()" style="background:#f1f5f9; color:var(--primary-dark); border:1px solid #cbd5e1; padding:5px 12px; border-radius:6px; font-size:0.8rem; font-weight:600; cursor:pointer; font-family:inherit;">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Fill Test Credentials (2x Pass)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Complete Dynamic Admin Control Panel Modal -->
+  <div class="modal" id="adminModal">
+    <div class="modal-content">
+      <button type="button" class="close-modal" onclick="closeAdmin()">&times;</button>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:15px; padding-right:25px;">
+        <h2 style="color:var(--primary);"><i class="fa-solid fa-sliders"></i> Dynamic Admin Control Panel</h2>
+        <button type="button" class="btn-danger-small" style="margin-top:0;" onclick="logoutAdmin()"><i class="fa-solid fa-right-from-bracket"></i> Lock / Logout</button>
+      </div>
+
+      <div class="admin-nav-tabs">
+        <button type="button" class="admin-tab-pill active" onclick="switchAdminTab('tab-appointments', this)"><i class="fa-solid fa-calendar-check"></i> Appointments</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-general', this)"><i class="fa-solid fa-hospital"></i> General & Notice</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-depts', this)"><i class="fa-solid fa-tooth"></i> Departments & Sub-Depts</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-blogs', this)"><i class="fa-solid fa-newspaper"></i> Blog Posts</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-reviews', this)"><i class="fa-brands fa-google"></i> Google Reviews (4)</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-security', this)"><i class="fa-solid fa-key"></i> Security</button>
+      </div>
+
+      <!-- TAB 1: Live Patient Appointments Viewer -->
+      <div id="tab-appointments" class="admin-tab-pane active">
+        <div class="admin-section-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <h4 style="margin:0; border:none;"><i class="fa-solid fa-users"></i> Live Patient Serial List (Google Sheet → Appointments ট্যাব)</h4>
+            <button type="button" class="btn-sub-action" style="margin:0;" onclick="fetchAdminAppointments()"><i class="fa-solid fa-rotate"></i> Refresh List</button>
+          </div>
+          <p style="font-size:0.84rem; color:var(--text-muted); margin-bottom:12px;">
+            রোগী অ্যাপয়েন্টমেন্ট ফর্ম সাবমিট করলে তথ্য সরাসরি আপনার Google Sheet-এর <strong>Appointments</strong> শিটে জমা হয় এবং এখান থেকে স্ট্যাটাস আপডেট করা যায়।
+          </p>
+          <div id="appointments-list-container" class="app-table-wrap">
+            <p style="color:var(--text-muted); font-size:0.9rem;">Loading patient appointments...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: General Info, Top Notice & Stats -->
+      <div id="tab-general" class="admin-tab-pane">
+        <div class="admin-section-box">
+          <h4><i class="fa-solid fa-bullhorn"></i> Live Top Notice Bar & Stats</h4>
+          <div class="form-group">
+            <label>Top Live Notice Banner Text:</label>
+            <input type="text" id="in-noticeText">
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Experience Years Stat:</label>
+              <input type="text" id="in-statYears">
+            </div>
+            <div class="form-group">
+              <label>Treated Patients Stat:</label>
+              <input type="text" id="in-statPatients">
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-section-box">
+          <h4><i class="fa-solid fa-hospital"></i> General Info, Social Links & Google Sheet Backend URL</h4>
+          <div class="form-group">
+            <label>Google Apps Script Web App URL (GitHub Pages থেকে Google Sheet কানেক্ট করার জন্য):</label>
+            <input type="url" id="in-scriptApiUrl" placeholder="https://script.google.com/macros/s/YOUR_DEPLOY_ID/exec">
+          </div>
+          <div class="form-group">
+            <label>Chamber Name:</label>
+            <input type="text" id="in-chamberName">
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>WhatsApp Link:</label>
+              <input type="url" id="in-whatsappUrl">
+            </div>
+            <div class="form-group">
+              <label>Facebook Link:</label>
+              <input type="url" id="in-facebookUrl">
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Instagram Link:</label>
+              <input type="url" id="in-instagramUrl">
+            </div>
+            <div class="form-group">
+              <label>Mobile Number:</label>
+              <input type="text" id="in-phone">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Address:</label>
+            <input type="text" id="in-address">
+          </div>
+          <div class="form-group">
+            <label>Visiting Hours:</label>
+            <input type="text" id="in-hours">
+          </div>
+          <div class="form-group">
+            <label>Hero Main Title:</label>
+            <input type="text" id="in-heroTitle">
+          </div>
+          <div class="form-group">
+            <label>Hero Subtitle:</label>
+            <input type="text" id="in-heroSubtitle">
+          </div>
+          <div class="form-group">
+            <label>About Us Image URL:</label>
+            <input type="url" id="in-aboutImg">
+          </div>
+          <div class="form-group">
+            <label>About Us Description:</label>
+            <textarea rows="3" id="in-aboutDesc"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Home Slider Images (কমা দিয়ে লিংক দিন):</label>
+            <textarea rows="2" id="in-sliderImages"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Main Departments + Sub-Departments + Photos Editor -->
+      <div id="tab-depts" class="admin-tab-pane">
+        <div class="admin-section-box">
+          <h4><i class="fa-solid fa-tooth"></i> Manage Main Department & Its Inner Sub-Departments</h4>
+          <div class="form-group">
+            <label>Select Main Department (৮টি মূল বিভাগের যেকোনো একটি):</label>
+            <select id="admin-dept-select" onchange="loadDeptToAdminForm()"></select>
+          </div>
+          <div class="form-group">
+            <label>Main Department Name:</label>
+            <input type="text" id="in-deptName">
+          </div>
+          <div class="form-group">
+            <label>Department Tagline:</label>
+            <input type="text" id="in-deptTagline">
+          </div>
+          <div class="form-group">
+            <label>Sub-Departments Inside This Division (প্রতি লাইনে: <code>সাব-বিভাগের নাম | সংক্ষিপ্ত বিবরণ</code>):</label>
+            <textarea rows="4" id="in-deptSubDepts" placeholder="Single & Multi-Visit RCT | ব্যথামুক্ত রুট ক্যানেল চিকিৎসা"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Department Overview Description:</label>
+            <textarea rows="3" id="in-deptDesc"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Clinical Procedures (প্রতি লাইনে একটি করে সেবার নাম লিখুন):</label>
+            <textarea rows="4" id="in-deptProcs"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Department Related Gallery Photos (প্রতি লাইনে: <code>ছবির লিংক | ছবির ক্যাপশন</code>):</label>
+            <textarea rows="4" id="in-deptPhotos"></textarea>
+          </div>
+          <button type="button" class="btn-sub-action" onclick="applyDeptAdminEdit()"><i class="fa-solid fa-check"></i> Update This Department</button>
+          <button type="button" class="btn-sub-action" style="background:#16a34a;" onclick="addNewDepartment()"><i class="fa-solid fa-plus"></i> + Add New Department</button>
+          <button type="button" class="btn-danger-small" onclick="deleteCurrentDepartment()"><i class="fa-solid fa-trash"></i> Delete Selected</button>
+        </div>
+      </div>
+
+      <!-- TAB 4: Blog Posts Editor -->
+      <div id="tab-blogs" class="admin-tab-pane">
+        <div class="admin-section-box">
+          <h4><i class="fa-solid fa-newspaper"></i> Manage Health Awareness Blog (Add, Edit & Delete)</h4>
+          <div class="form-group">
+            <label>Select Blog Article to Edit or Delete:</label>
+            <select id="admin-blog-select" onchange="loadBlogToAdminForm()"></select>
+          </div>
+          <div class="form-group">
+            <label>Blog Category:</label>
+            <input type="text" id="in-blogCategory">
+          </div>
+          <div class="form-group">
+            <label>Blog Title:</label>
+            <input type="text" id="in-blogTitle">
+          </div>
+          <div class="form-group">
+            <label>Blog Cover Photo URL:</label>
+            <input type="url" id="in-blogImage">
+          </div>
+          <div class="form-group">
+            <label>Short Summary:</label>
+            <textarea rows="2" id="in-blogSummary"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Full Awareness Article Text:</label>
+            <textarea rows="5" id="in-blogFullText"></textarea>
+          </div>
+          <button type="button" class="btn-sub-action" onclick="applyBlogAdminEdit()"><i class="fa-solid fa-check"></i> Update This Post</button>
+          <button type="button" class="btn-sub-action" style="background:#16a34a;" onclick="addNewBlogPost()"><i class="fa-solid fa-plus"></i> + Add New Post</button>
+          <button type="button" class="btn-danger-small" onclick="deleteCurrentBlogPost()"><i class="fa-solid fa-trash"></i> Delete Post</button>
+        </div>
+      </div>
+
+      <!-- TAB 5: Google Reviews Manager (4 Reviews + Google Business Review Link) -->
+      <div id="tab-reviews" class="admin-tab-pane">
+        <div class="admin-section-box">
+          <h4><i class="fa-brands fa-google" style="color:#ea4335;"></i> Google Business Review Link & 4 Featured Reviews</h4>
+          <div class="form-group">
+            <label>Google Business Profile Review Link (রোগীরা গুগলে রিভিউ দেওয়ার বা দেখার লিংক):</label>
+            <input type="url" id="in-googleReviewUrl" placeholder="https://g.page/r/.../review">
+          </div>
+
+          <div id="admin-reviews-editor-list"></div>
+        </div>
+      </div>
+
+      <!-- TAB 6: Security Credentials -->
+      <div id="tab-security" class="admin-tab-pane">
+        <div class="admin-section-box" style="background:#fef2f2; border-color:#fecaca;">
+          <h4><i class="fa-solid fa-key" style="color:#b91c1c;"></i> Change Admin Email or Password</h4>
+          <div class="form-row-2">
+            <div class="form-group" style="margin-bottom:0;">
+              <label>New Admin Email (ঐচ্ছিক):</label>
+              <input type="email" id="in-newEmail" placeholder="Leave blank to keep current">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label>New Password (ঐচ্ছিক):</label>
+              <input type="password" id="in-newPass" placeholder="Leave blank to keep current">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-save" id="saveBtn" onclick="saveChanges()"><i class="fa-solid fa-cloud-arrow-up"></i> Save & Publish All Updates to Google Sheet</button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // [গুরুত্বপূর্ণ কনফিগারেশন]: GitHub Pages থেকে Google Sheet কানেক্ট করতে চাইলে
+    // নিচের কোটেশনের ভেতরে আপনার Google Apps Script Web App URL পেস্ট করুন:
+    // উদাহরণ: const GOOGLE_SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycb.../exec";
+    // =========================================================================
+    const GOOGLE_SCRIPT_WEBAPP_URL = "";
+
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    const todayStr = new Date().toISOString().split('T')[0];
+    document.getElementById('app-date').setAttribute('min', todayStr);
+    document.getElementById('app-date').value = todayStr;
+
+    function updateChamberLiveStatus() {
+      const now = new Date();
+      const hour = now.getHours();
+      const dot = document.getElementById('status-dot');
+      const txt = document.getElementById('status-text');
+      if (hour >= 16 && hour < 21) {
+        dot.classList.remove('closed');
+        txt.innerText = "Chamber Open Now (4 PM - 9 PM)";
+      } else {
+        dot.classList.add('closed');
+        txt.innerText = "Chamber Closed (Opens at 4:00 PM)";
+      }
+    }
+    updateChamberLiveStatus();
+    setInterval(updateChamberLiveStatus, 60000);
+
+    const imgLibrary = {
+      chairExam: "https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=900",
+      dentistCheckup: "https://images.pexels.com/photos/3845766/pexels-photo-3845766.jpeg?auto=compress&cs=tinysrgb&w=900",
+      dentalTools: "https://images.pexels.com/photos/3779709/pexels-photo-3779709.jpeg?auto=compress&cs=tinysrgb&w=900",
+      healthySmile: "https://images.pexels.com/photos/3845625/pexels-photo-3845625.jpeg?auto=compress&cs=tinysrgb&w=900",
+      prostheticCrown: "https://images.pexels.com/photos/6812561/pexels-photo-6812561.jpeg?auto=compress&cs=tinysrgb&w=900",
+      rootCanalCare: "https://images.pexels.com/photos/6627536/pexels-photo-6627536.jpeg?auto=compress&cs=tinysrgb&w=900",
+      gumScalingCare: "https://images.pexels.com/photos/5355895/pexels-photo-5355895.jpeg?auto=compress&cs=tinysrgb&w=900",
+      childDentalCare: "https://images.pexels.com/photos/6812453/pexels-photo-6812453.jpeg?auto=compress&cs=tinysrgb&w=900",
+      oralSurgeryCare: "https://images.pexels.com/photos/4269693/pexels-photo-4269693.jpeg?auto=compress&cs=tinysrgb&w=900",
+      clinicConsultation: "https://images.pexels.com/photos/3845741/pexels-photo-3845741.jpeg?auto=compress&cs=tinysrgb&w=900"
+    };
+
+    const dentalImgPool = Object.values(imgLibrary);
+
+    function photoObj(url, caption) {
+      return { url: url, caption: caption };
+    }
+
+    const defaultReviews4 = [
+      {
+        name: "Md. Mahmudul Hasan",
+        tag: "Google Review • Root Canal & Crown",
+        rating: 5,
+        text: "আমার দাঁতের তীব্র ব্যথা ছিল। এখানে ডিজিটাল RVG এক্স-রে করে ব্যথামুক্তভাবে রুট ক্যানেল (RCT) ও ক্যাপ লাগানো হয়েছে। চিকিৎসা ও ব্যবহার অসাধারণ।"
+      },
+      {
+        name: "Sadia Afrin",
+        tag: "Google Review • Scaling & Gum Care",
+        rating: 5,
+        text: "মাড়ি থেকে রক্ত পড়া ও পাথর জমার সমস্যার জন্য স্কেলিং করিয়েছি। খুবই যত্নসহকারে ও পরিচ্ছন্ন পরিবেশে চিকিৎসা দেওয়া হয়। শিরোমনি বাজারের সেরা চেম্বার।"
+      },
+      {
+        name: "Tariqul Islam Rubel",
+        tag: "Google Review • Pediatric Dental Care",
+        rating: 5,
+        text: "আমার বাচ্চার দাঁতের ফিলিং ও চিকিৎসার জন্য নিয়ে গিয়েছিলাম। বাচ্চাদের প্রতি উনার আন্তরিক আচরণে ছেলে একদমই ভয় পায়নি।"
+      },
+      {
+        name: "Nusrat Jahan Keya",
+        tag: "Google Review • Composite Filling",
+        rating: 5,
+        text: "সামনের ভাঙা দাঁতে কম্পোজিট ফিলিং করিয়েছি, এখন একদম স্বাভাবিক দেখা যায়। দীর্ঘ ১৪ বছর ধরে আমাদের পরিবার এখান থেকেই সেবা নিচ্ছে।"
+      }
+    ];
+
+    const defaultBlogs = [
+      {
+        category: "Tooth Sensitivity (দাঁত শিরশির)",
+        title: "দাঁত শিরশির করে কেন? ঠান্ডা, গরম বা টক খাবারে শিরশির করলে করণীয় কী?",
+        summary: "ঠান্ডা পানি, গরম চা, মিষ্টি বা টক খাবার খেলে দাঁতে হঠাৎ বিদ্যুৎ চমকানোর মতো শিরশির অনুভূতি হয় কেন এবং ঘরোয়া ও ডাক্তারি করণীয় কী তা জেনে নিন।",
+        image: imgLibrary.dentistCheckup,
+        fullText: "ঠান্ডা পানি, বরফ, গরম চা বা মিষ্টি-টক খাবার খেলে দাঁতে তীক্ষ্ণ শিরশির অনুভূতি হওয়াকে চিকিৎসা বিজ্ঞানে Dentinal Hypersensitivity বলা হয়।\n\nদাঁত শিরশির করে কেন?\n১. দাঁতের বাইরের শক্ত আবরণ এনামেল (Enamel) ক্ষয় হয়ে ভেতরের ডেন্টিন (Dentin) উন্মুক্ত হয়ে গেলে।\n২. খুব শক্ত ব্রাশ বা আড়াআড়ি জোরে ব্রাশ করার ফলে দাঁতের গোড়া ক্ষয় (Cervical Abrasion) হলে।\n৩. মাড়ি নিচে নেমে গিয়ে দাঁতের শিকড়ের অংশ বেরিয়ে আসলে (Gingival Recession)।\n৪. দাঁতে প্রাথমিক গর্ত বা ক্যারিজ, পুরোনো ফিলিং খুলে যাওয়া বা দাঁতে সূক্ষ্ম ফাটল থাকলে।\n\nকরণীয় কী?\n• নরম শলাকার (Soft) ব্রাশ ব্যবহার করুন এবং মাড়ি থেকে দাঁতের দিকে আলতোভাবে ব্রাশ করুন।\n• শিরশির কমানোর Desensitizing / Fluoride টুথপেস্ট দিয়ে নিয়মিত ব্রাশ করুন (একটু সময় ধরে রেখে কুলকুচি করুন)।\n• অতিরিক্ত টক, কোমল পানীয় ও বরফ বা খুব গরম খাবার একসাথে খাওয়া এড়িয়ে চলুন।\n• কয়েকদিনেও শিরশির না কমলে ডেন্টাল চেম্বারে গিয়ে গর্ত বা ক্ষয় পরীক্ষা করে ফিলিং বা প্রোটেক্টিভ লেয়ার দিয়ে চিকিৎসা করান।"
+      },
+      {
+        category: "Gum Health Awareness (মাড়ির সুস্থতা)",
+        title: "মাড়ি দিয়ে রক্ত পড়া (Gingivitis) কেন হয় এবং অবহেলা করলে কী বিপদ হতে পারে?",
+        summary: "ব্রাশ করার সময় বা শক্ত কিছু কামড় দিলে মাড়ি দিয়ে রক্ত পড়া মাড়ির প্রদাহের প্রথম লক্ষণ। সময়মতো স্কেলিং না করালে মাড়ি ক্ষয় হয়ে অকালে সুস্থ দাঁতও নড়ে পড়ে যেতে পারে।",
+        image: imgLibrary.gumScalingCare,
+        fullText: "মাড়ি দিয়ে রক্ত পড়া (Bleeding Gums) আমাদের দেশে অত্যন্ত সাধারণ একটি সমস্যা, যাকে অনেকেই অবহেলা করেন। দাঁতের গোড়ায় জমে থাকা প্লাক ও পাথর (Calculus) থেকে ব্যাকটেরিয়ার সংক্রমণ হয়ে মাড়িতে প্রদাহ সৃষ্টি হয়, যাকে চিকিৎসা বিজ্ঞানে Gingivitis বলা হয়।\n\nঅবহেলা করলে কী হয়?\nপ্রাথমিক অবস্থায় চিকিৎসা না নিলে এই প্রদাহ গভীর হয়ে পেরিওডন্টাইটিসে (Periodontitis) রূপ নেয়। ফলে দাঁত ধরে রাখা চোয়ালের হাড় ক্ষয় হতে থাকে, মাড়ি নিচে নেমে যায় এবং একসময় সুস্থ দাঁতও নড়ে পড়ে যায়।\n\nসচেতনতা ও করণীয়:\n• প্রতিদিন সকালে নাস্তার পর ও রাতে ঘুমানোর আগে নরম শলাকার (Soft) ব্রাশ দিয়ে সঠিক নিয়মে ব্রাশ করুন।\n• প্রতি ৬ মাস পরপর ডেন্টাল চেম্বারে গিয়ে আল্ট্রাসনিক স্কেলিং (Ultrasonic Scaling) ও পলিশিং করিয়ে দাঁতের পাথর পরিষ্কার রাখুন।"
+      },
+      {
+        category: "Save Natural Tooth (দাঁত সংরক্ষণ)",
+        title: "দাঁতে ব্যথা হলেই দাঁত ফেলে দেবেন না — রুট ক্যানেল (RCT) করে প্রাকৃতিক দাঁত বাঁচান",
+        summary: "অনেকেই দাঁতে তীব্র ব্যথা বা গর্ত হলে দাঁত তুলে ফেলতে চান। কিন্তু আধুনিক রোটারি এন্ডোডন্টিকস ও ডিজিটাল RVG-এর মাধ্যমে ব্যথামুক্তভাবে প্রাকৃতিক দাঁত সারাজীবন সংরক্ষণ করা সম্ভব।",
+        image: imgLibrary.rootCanalCare,
+        fullText: "দাঁতের ক্ষয় বা ক্যারিজ যখন উপরের স্তর ভেদ করে দাঁতের ভেতরের স্নায়ু বা পাল্পে (Pulp) পৌঁছে যায়, তখন প্রচণ্ড ব্যথা ও ফোলা ভাব দেখা দেয়। এই অবস্থায় দাঁতটি ফেলে না দিয়ে রুট ক্যানেল ট্রিটমেন্ট (RCT) করে সংরক্ষণ করাই সবচেয়ে বিজ্ঞানসম্মত সমাধান।\n\nএকটি প্রাকৃতিক দাঁত ফেলে দিলে কী ক্ষতি হয়?\n• পাশের সুস্থ দাঁতগুলো ফাঁকা জায়গার দিকে হেলে পড়ে এবং কামড়ের ভারসাম্য নষ্ট হয়।\n• চোয়ালের হাড় ধীরে ধীরে সংকুচিত হতে থাকে।\n• কৃত্রিম দাঁত কখনোই প্রাকৃতিক দাঁতের মতো চিবানোর পূর্ণ শক্তি দিতে পারে না।\n\nতাই ব্যথা শুরু হলেই দ্রুত ডিজিটাল RVG এক্স-রে করিয়ে রুট ক্যানেল ও ক্যাপের মাধ্যমে আপনার অমূল্য দাঁতটি বাঁচান।"
+      },
+      {
+        category: "Preventive Care (দাঁত ক্ষয় প্রতিরোধ)",
+        title: "রাতে ব্রাশ না করে ঘুমানোর ভয়াবহ ক্ষতি ও সঠিক নিয়মে ব্রাশ করার কৌশল",
+        summary: "সারাদিন খাবার খাওয়ার পর রাতে ব্রাশ না করে ঘুমালে মুখের ভেতরে ব্যাকটেরিয়া অ্যাসিড তৈরি করে, যা রাতভর দাঁতের এনামেল ক্ষয় করে গর্ত বা ক্যারিজ সৃষ্টি করে।",
+        image: imgLibrary.chairExam,
+        fullText: "অনেকেই শুধু সকালে ঘুম থেকে উঠে ব্রাশ করেন, কিন্তু রাতে ঘুমানোর আগে ব্রাশ করেন না। অথচ দাঁতের সুরক্ষার জন্য রাতের ব্রাশ করাই সবচেয়ে বেশি জরুরি।\n\nকেন রাতে ব্রাশ করা অপরিহার্য?\nঘুমের সময় আমাদের মুখে লালা (Saliva) নিঃসরণ কমে যায়। ফলে রাতে খাবার কণা দাঁতের ফাঁকে জমে থাকলে ব্যাকটেরিয়া দ্রুত বংশবিস্তার করে এবং অ্যাসিড তৈরি করে দাঁতের এনামেল গলিয়ে ফেলে।\n\nসঠিক নিয়মে ব্রাশ করার টিপস:\n• ফ্লোরাইডযুক্ত টুথপেস্ট ব্যবহার করুন।\n• ব্রাশ খুব জোরে আড়াআড়ি না ঘষে মাড়ি থেকে দাঁতের দিকে আলতোভাবে ঘুরিয়ে ব্রাশ করুন।\n• মিষ্টি ও আঠালো খাবার খাওয়ার পর ভালোভাবে কুলকুচি করুন।"
+      },
+      {
+        category: "Oral Cancer & Habit Awareness (সতর্কতা)",
+        title: "পান, সুপারি, জর্দা ও ধূমপান: মুখের ঘা ও ওরাল ক্যান্সারের ঝুঁকি থেকে সাবধান হোন",
+        summary: "দীর্ঘদিন পান-জর্দা, তামাক বা ধূমপানের অভ্যাসে মুখের ভেতরে সাদা বা লাল দাগ, মুখ হাঁ করতে কষ্ট হওয়া এবং দীর্ঘস্থায়ী ঘা সৃষ্টি হতে পারে। প্রাথমিক শনাক্তকরণ জীবন বাঁচায়।",
+        image: imgLibrary.oralSurgeryCare,
+        fullText: "আমাদের দেশে মুখগহ্বরের ক্যান্সার ও প্রি-ক্যান্সারাস লেশন (যেমন: Oral Submucous Fibrosis বা Leukoplakia)-এর প্রধান কারণ হলো পান-সুপারি, জর্দা, গুল ও ধূমপানের অভ্যাস।\n\nকোন লক্ষণগুলো দেখলে সতর্ক হবেন?\n• মুখের ভেতরে বা জিহ্বায় এমন কোনো ঘা যা ২ সপ্তাহের বেশি সময় ধরে শুকাচ্ছে না।\n• গালের ভেতরের চামড়া শক্ত হয়ে যাওয়া এবং ঝাল খাবার খেলে অতিরিক্ত জ্বালাপোড়া করা।\n• মুখ পুরোপুরি হাঁ করতে (Mouth Opening) বাধা অনুভব করা।\n\nসচেতনতা:\nতামাক ও জর্দা পরিহার করুন এবং মুখের ভেতরে কোনো অস্বাভাবিক দাগ বা ঘা দেখলে দেরি না করে অভিজ্ঞ ডেন্টাল চেম্বারে পরীক্ষা করান।"
+      },
+      {
+        category: "Pediatric Oral Health (শিশুদের দাঁতের যত্ন)",
+        title: "শিশুদের দুধদাঁতের যত্ন: দুধদাঁত নষ্ট হলে ভবিষ্যতে স্থায়ী দাঁত আঁকাবাঁকা হয় কেন?",
+        summary: "দুধদাঁত পড়ে যাবে ভেবে অনেকেই শিশুদের দাঁতের গর্ত বা ব্যথার চিকিৎসা করান না। অথচ দুধদাঁত অকালে নষ্ট হলে স্থায়ী দাঁতের জায়গা সংকুচিত হয়ে দাঁত উঁচু-নিচু হয়ে ওঠে।",
+        image: imgLibrary.childDentalCare,
+        fullText: "শিশুদের ২০টি দুধদাঁত (Deciduous Teeth) কেবল খাবার চিবানোর জন্যই নয়, বরং নিচে থাকা স্থায়ী দাঁতগুলোকে সঠিক অবস্থানে গাইড করার জন্য প্রাকৃতিক 'Space Maintainer' হিসেবে কাজ করে।\n\nঅভিভাবকদের করণীয়:\n• শিশুকে রাতে ফিডার বা দুধ খাওয়ানোর পর পরিষ্কার ভেজা কাপড় দিয়ে মাড়ি ও দাঁত মুছে দিন, নতুবা 'Nursing Bottle Caries' হতে পারে।\n• শিশুর দাঁতে কালো দাগ বা গর্ত দেখা দিলে দাঁত না ফেলে ফিলিং বা পালপেকটমি (Pulpectomy) করিয়ে সংরক্ষণ করুন।\n• ৬ বছর বয়সে প্রথম স্থায়ী দাঁত (First Permanent Molar) ওঠার পর ডেন্টিস্টের পরামর্শে 'Pit & Fissure Sealant' করিয়ে নিলে দাঁত পোকা লাগা থেকে সুরক্ষিত থাকে।"
+      }
+    ];
+
+    const defaultDepartments = [
+      {
+        id: "conservative",
+        name: "Conservative Dentistry",
+        tagline: "Preserving Natural Tooth Structure & Dental Integrity",
+        subDepartments: [
+          { name: "Caries & Enamel Care", desc: "দাঁতের ক্ষয় বা ক্যারিজ নিয়ন্ত্রণ ও এনামেল সুরক্ষা।" },
+          { name: "Sensitivity & Pulp Capping", desc: "দাঁত শিরশির কমানো ও পাল্প সুরক্ষা (Vital Pulp Therapy)।" },
+          { name: "Preventive Sealants", desc: "দাঁতের খাঁজ বা পিট-ফিশার সিলেন্ট ও ফ্লোরাইড সুরক্ষা।" }
+        ],
+        description: "Conservative Dentistry focuses on preventing, diagnosing, and conserving natural enamel and dentin. Sub-divisions inside this department handle caries control, tooth sensitivity relief, and preventive sealants.",
+        procedures: [
+          "Minimally Invasive Caries Excavation & Management",
+          "Pulp Capping (Direct & Indirect) for Vital Pulp Therapy",
+          "Desensitization Therapy for Hypersensitive Teeth",
+          "Preventive Pit & Fissure Sealants and Fluoride Varnish"
+        ],
+        photos: [
+          photoObj(imgLibrary.chairExam, "Enamel Preservation Checkup"),
+          photoObj(imgLibrary.dentistCheckup, "Sensitivity & Caries Assessment"),
+          photoObj(imgLibrary.dentalTools, "Conservative Care Instruments"),
+          photoObj(imgLibrary.healthySmile, "Natural Tooth Conservation")
+        ]
+      },
+      {
+        id: "endodontics",
+        name: "Endodontics",
+        tagline: "Painless Root Canal Therapy & Dental Pulp Care",
+        subDepartments: [
+          { name: "Single & Multi-Visit RCT", desc: "ডিজিটাল RVG গাইডেড রুট ক্যানেল চিকিৎসা।" },
+          { name: "Abscess & Retreatment", desc: "দাঁতের গোড়ার ফোলা/পুঁজ বা পুরোনো RCT রিট্রিটমেন্ট।" },
+          { name: "Post & Core Build-up", desc: "রুট ক্যানেলের পর দাঁত মজবুত করার পোস্ট ও কোর।" }
+        ],
+        description: "Our Endodontics division treats infected or inflamed dental pulp using Digital RVG and rotary precision to save natural teeth.",
+        procedures: [
+          "Single-Visit & Multi-Visit Painless Root Canal Treatment (RCT)",
+          "Rotary Endodontics & Endodontic Retreatment",
+          "Management of Acute Dental Abscess & Periapical Lesions",
+          "Post & Core Build-up for Structurally Compromised Teeth"
+        ],
+        photos: [
+          photoObj(imgLibrary.rootCanalCare, "Root Canal & Pulp Therapy"),
+          photoObj(imgLibrary.dentalTools, "Canal Cleaning Precision"),
+          photoObj(imgLibrary.dentistCheckup, "Pain & RVG Evaluation"),
+          photoObj(imgLibrary.prostheticCrown, "Post-RCT Crown Protection")
+        ]
+      },
+      {
+        id: "operative",
+        name: "Operative Dentistry",
+        tagline: "Aesthetic Restorations & Natural Smile Reconstruction",
+        subDepartments: [
+          { name: "Tooth-Colored Composite", desc: "দাঁতের রঙের সাথে মিলিয়ে লাইট-কিউর ফিলিং।" },
+          { name: "GIC & Base Restorations", desc: "গ্লাস আয়োনোমার ও প্রটেক্টিভ ফিলিং।" },
+          { name: "Fracture & Gap Bonding", desc: "ভাঙা দাঁত জোড়া দেওয়া ও দাঁতের ফাঁক বন্ধ করা।" }
+        ],
+        description: "Operative Dentistry restores decayed, chipped, or fractured teeth with lifelike tooth-colored composite and GIC materials.",
+        procedures: [
+          "Tooth-Colored Nano-Hybrid Light-Cure Composite Fillings",
+          "Glass Ionomer Cement (GIC) & Sandwich Restorations",
+          "Anterior Aesthetic Build-up & Diastema (Gap) Closure",
+          "Fractured Tooth Edge Reconstruction & Bonding"
+        ],
+        photos: [
+          photoObj(imgLibrary.healthySmile, "Composite Tooth Restoration"),
+          photoObj(imgLibrary.dentistCheckup, "Shade Matching & Bonding"),
+          photoObj(imgLibrary.clinicConsultation, "Smile Makeover Planning"),
+          photoObj(imgLibrary.dentalTools, "Light-Cure Polishing Kit")
+        ]
+      },
+      {
+        id: "prosthodontics",
+        name: "Prosthodontics",
+        tagline: "Precision Crowns, Bridges & Complete Denture Rehabilitation",
+        subDepartments: [
+          { name: "Crowns & Fixed Bridges", desc: "জিরকোনিয়া, সিরামিক ও PFM ক্যাপ এবং ফিক্সড ব্রিজ।" },
+          { name: "Complete & Partial Dentures", desc: "সম্পূর্ণ দাঁতের সেট ও আংশিক কৃত্রিম দাঁত (RPD / CPD)।" },
+          { name: "Bite & Denture Repair", desc: "কামড়ের ভারসাম্য ঠিক করা ও কৃত্রিম দাঁত মেরামত।" }
+        ],
+        description: "Prosthodontics replaces missing teeth with custom crowns, bridges, and dentures for comfortable chewing and natural appearance.",
+        procedures: [
+          "Zirconia, E-Max All-Ceramic & PFM Crowns",
+          "Fixed Partial Dentures (Dental Bridges) for Missing Teeth",
+          "Complete Dentures & Flexible Removable Dentures",
+          "Denture Relining, Rebasing & Urgent Prosthesis Repair"
+        ],
+        photos: [
+          photoObj(imgLibrary.prostheticCrown, "Crown & Bridge Prosthesis"),
+          photoObj(imgLibrary.healthySmile, "Natural Bite & Prosthetic Fit"),
+          photoObj(imgLibrary.clinicConsultation, "Denture & Bridge Plan"),
+          photoObj(imgLibrary.chairExam, "Occlusal Alignment Check")
+        ]
+      },
+      {
+        id: "periodontology",
+        name: "Periodontology",
+        tagline: "Healthy Gums & Strong Supporting Bone Foundation",
+        subDepartments: [
+          { name: "Ultrasonic Scaling & Polishing", desc: "দাঁতের পাথর, দাগ ও প্লাক পরিষ্কার করা।" },
+          { name: "Bleeding & Gum Inflammation", desc: "মাড়ি দিয়ে রক্ত পড়া ও ফোলা মাড়ির চিকিৎসা।" },
+          { name: "Deep Curettage & Splinting", desc: "গভীর মাড়ির চিকিৎসা ও নড়বড়ে দাঁত স্থিতিশীল করা।" }
+        ],
+        description: "Periodontology protects the gums and bone supporting your teeth through ultrasonic scaling, gum therapy, and oral hygiene care.",
+        procedures: [
+          "Ultrasonic Scaling, Tartar Removal & Air-Flow Polishing",
+          "Deep Subgingival Curettage & Root Planing",
+          "Treatment of Bleeding, Swollen & Receding Gums",
+          "Periodontal Splinting & Halitosis Management"
+        ],
+        photos: [
+          photoObj(imgLibrary.gumScalingCare, "Ultrasonic Scaling & Gum Care"),
+          photoObj(imgLibrary.dentistCheckup, "Gum & Pocket Examination"),
+          photoObj(imgLibrary.healthySmile, "Healthy Pink Gum Line"),
+          photoObj(imgLibrary.dentalTools, "Periodontal Hygiene Tools")
+        ]
+      },
+      {
+        id: "orthodontics",
+        name: "Orthodontics",
+        tagline: "Teeth Alignment, Bite Correction & Confident Smiles",
+        subDepartments: [
+          { name: "Fixed Braces Alignment", desc: "আঁকাবাঁকা, উঁচু-নিচু বা ফাঁকা দাঁত সোজা করার ব্রেসেস।" },
+          { name: "Removable Appliances", desc: "অল্প বয়সী বা নির্দিষ্ট কেসের রিমুভেবল অ্যালায়েন্স।" },
+          { name: "Retainers & Follow-up", desc: "চিকিৎসা শেষে দাঁত আগের অবস্থায় না যাওয়ার রিটেইনার।" }
+        ],
+        description: "Orthodontics aligns crowded, spaced, or protruding teeth and improves bite harmony for a confident smile.",
+        procedures: [
+          "Fixed Metallic & Aesthetic Ceramic Braces Treatment",
+          "Correction of Crowded, Crooked & Forwardly Placed Teeth",
+          "Space Closure & Midline Diastema Alignment",
+          "Post-Treatment Orthodontic Retainers"
+        ],
+        photos: [
+          photoObj(imgLibrary.healthySmile, "Aligned Smile & Bite Balance"),
+          photoObj(imgLibrary.clinicConsultation, "Orthodontic Alignment Plan"),
+          photoObj(imgLibrary.dentistCheckup, "Tooth Spacing Assessment"),
+          photoObj(imgLibrary.chairExam, "Braces & Retainer Check")
+        ]
+      },
+      {
+        id: "pediatrics",
+        name: "Pediatric Dentistry",
+        tagline: "Gentle, Fear-Free Dental Care for Infants, Children & Teens",
+        subDepartments: [
+          { name: "Milk Tooth Filling & Pulpectomy", desc: "শিশুর দুধদাঁতের গর্ত ফিলিং ও পালপ চিকিৎসা।" },
+          { name: "Space Maintainers & Sealants", desc: "স্থায়ী দাঁতের জায়গা ধরে রাখা ও সিলেন্ট সুরক্ষা।" },
+          { name: "Kids Checkup & Trauma Care", desc: "শিশুদের ভয়মুক্ত চেকআপ ও দাঁতে আঘাতের চিকিৎসা।" }
+        ],
+        description: "Pediatric Dentistry provides gentle, fear-free dental treatments for children to protect milk teeth and guide permanent teeth.",
+        procedures: [
+          "Child-Friendly Oral Checkups & Preventive Counseling",
+          "Pulpectomy & Pulpotomy for Deciduous (Milk) Teeth",
+          "Pit & Fissure Sealants & Space Maintainers",
+          "Emergency Care for Pediatric Dental Trauma"
+        ],
+        photos: [
+          photoObj(imgLibrary.childDentalCare, "Gentle Child Dental Care"),
+          photoObj(imgLibrary.clinicConsultation, "Friendly Kids Counseling"),
+          photoObj(imgLibrary.healthySmile, "Healthy Growing Smile"),
+          photoObj(imgLibrary.chairExam, "Fear-Free Kids Checkup")
+        ]
+      },
+      {
+        id: "oral-surgery",
+        name: "Oral Surgery",
+        tagline: "Safe, Aseptic Minor Oral & Maxillofacial Surgical Procedures",
+        subDepartments: [
+          { name: "Tooth Extraction & Wisdom Tooth", desc: "নিরাপদ দাঁত তোলা ও আঁকাবাঁকা/আক্কেল দাঁত অপসারণ।" },
+          { name: "Abscess Drainage & Cyst Care", desc: "মুখের ফোলা/পুঁজ নিষ্কাশন ও সিস্ট/মুখে ঘায়ের চিকিৎসা।" },
+          { name: "Pre-Prosthetic & Minor Surgery", desc: "কৃত্রিম দাঁতের উপযোগী রিজ প্রস্তুতি ও স্যালাইভার/সফট-টিস্যু কেয়ার।" }
+        ],
+        description: "Oral Surgery covers safe, sterile minor oral surgical procedures including wisdom tooth removal and infection drainage.",
+        procedures: [
+          "Atraumatic Routine & Complicated Tooth Extractions",
+          "Surgical Removal of Impacted Wisdom Teeth (Third Molars)",
+          "Incision & Drainage of Acute Orofacial Infections",
+          "Alveoloplasty & Minor Soft-Tissue Procedures"
+        ],
+        photos: [
+          photoObj(imgLibrary.oralSurgeryCare, "Aseptic Oral & Wisdom Surgery"),
+          photoObj(imgLibrary.dentalTools, "Sterile Surgical Kit"),
+          photoObj(imgLibrary.dentistCheckup, "Pre-Surgery Evaluation"),
+          photoObj(imgLibrary.chairExam, "Post-Extraction Care")
+        ]
+      }
+    ];
+
+    const default5Sliders = [
+      imgLibrary.chairExam,
+      imgLibrary.rootCanalCare,
+      imgLibrary.gumScalingCare,
+      imgLibrary.prostheticCrown,
+      imgLibrary.childDentalCare
+    ];
+
+    let siteConfig = {
+      chamberName: "Dental Care & Cure Center",
+      adminEmail: "admin@dentalcare.com",
+      adminPassword: "",
+      scriptApiUrl: GOOGLE_SCRIPT_WEBAPP_URL,
+      googleReviewUrl: "https://www.google.com/maps",
+      noticeText: "📢 প্রতিদিন বিকাল ৪:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833",
+      statYears: "14+",
+      statPatients: "15,000+",
+      whatsappUrl: "https://wa.me/8801810338833",
+      facebookUrl: "https://www.facebook.com",
+      instagramUrl: "https://www.instagram.com",
+      heroTitle: "Trusted Center for Modern & Painless Dental Care",
+      heroSubtitle: "Equipped with Digital RVG X-Ray, Portable Imaging & Advanced Clinical Protocols — এখানে দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে বিশ্বস্ততার সাথে চিকিৎসা সেবা দিয়ে যাচ্ছে।",
+      aboutImg: imgLibrary.chairExam,
+      aboutDesc: "Located at Shiromoni Bazar, Khanjahan Ali, Khulna, Dental Care & Cure Center has been proudly serving the community with dedication, clinical excellence, and compassionate care for over 14 years (এখানে দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে চিকিৎসা সেবা দিয়ে যাচ্ছে). Our clinic combines strict sterilization protocols with modern diagnostic technologies—including Digital RVG and Portable X-Ray systems—to deliver accurate, painless, and long-lasting dental treatments across our 8 specialized dental departments.",
+      sliderImages: default5Sliders.join(", "),
+      galleryImages: "",
+      address: "Shiromoni Bazar, Khanjahan Ali, Khulna (শিরোমনি বাজার, খানজাহান আলী, খুলনা)",
+      phone: "01810338833",
+      hours: "Everyday: 4:00 PM – 9:00 PM (প্রতিদিন বিকাল ৪:০০ টা - রাত ৯:০০ টা)",
+      departmentsJson: JSON.stringify(defaultDepartments),
+      blogsJson: JSON.stringify(defaultBlogs),
+      reviewsJson: JSON.stringify(defaultReviews4)
+    };
+
+    let departmentsData = JSON.parse(JSON.stringify(defaultDepartments));
+    let blogsData = JSON.parse(JSON.stringify(defaultBlogs));
+    let reviewsData = JSON.parse(JSON.stringify(defaultReviews4));
+    let activeDeptIndex = 0;
+    let activeSubDeptIndex = 0;
+    let activeGalleryFilter = "ALL";
+    let currentSlide = 0;
+    let slideInterval;
+    let verifiedAuth = { email: "", pass1: "", pass2: "", isAuthenticated: false };
+
+    function normalizePhotoEntry(item, deptName, idx) {
+      if (typeof item === 'object' && item !== null && item.url) {
+        return { url: item.url.trim(), caption: (item.caption || `${deptName} — Care ${idx + 1}`).trim() };
+      }
+      const str = String(item || '').trim();
+      if (str.includes('|')) {
+        const parts = str.split('|');
+        return { url: parts[0].trim(), caption: (parts[1] || `${deptName} — Care ${idx + 1}`).trim() };
+      }
+      return { url: str, caption: `${deptName} — Clinical Care ${idx + 1}` };
+    }
+
+    function normalizeSubDeptEntry(item, idx) {
+      if (typeof item === 'object' && item !== null && item.name) {
+        return { name: item.name.trim(), desc: (item.desc || "").trim() };
+      }
+      const str = String(item || '').trim();
+      if (str.includes('|')) {
+        const parts = str.split('|');
+        return { name: parts[0].trim(), desc: (parts[1] || "").trim() };
+      }
+      return { name: str || `Sub-Division ${idx + 1}`, desc: "" };
+    }
+
+    function getActiveApiUrl() {
+      return (siteConfig.scriptApiUrl || GOOGLE_SCRIPT_WEBAPP_URL || localStorage.getItem('dcc_script_api_url') || "").trim();
+    }
+
+    async function callBackend(action, payloadObj) {
+      if (typeof google !== 'undefined' && google.script) {
+        return new Promise((resolve) => {
+          if (action === 'getData') {
+            google.script.run.withSuccessHandler(data => resolve({ success: true, data })).getSiteData();
+          } else if (action === 'saveSiteData') {
+            google.script.run.withSuccessHandler(res => resolve(res)).saveSiteData(payloadObj.newData, payloadObj.authPayload);
+          } else if (action === 'submitAppointment') {
+            google.script.run.withSuccessHandler(res => resolve(res)).submitAppointment(payloadObj.formData);
+          } else if (action === 'getAppointments') {
+            google.script.run.withSuccessHandler(res => resolve(res)).getAppointments(payloadObj.authPayload);
+          } else if (action === 'updateAppointmentStatus') {
+            google.script.run.withSuccessHandler(res => resolve(res)).updateAppointmentStatus(payloadObj.rowIndex, payloadObj.status, payloadObj.authPayload);
+          }
+        });
+      }
+
+      const apiUrl = getActiveApiUrl();
+      if (apiUrl) {
+        try {
+          if (action === 'getData') {
+            const resp = await fetch(apiUrl + '?action=getData');
+            return await resp.json();
+          } else {
+            const resp = await fetch(apiUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(Object.assign({ action: action }, payloadObj))
+            });
+            return await resp.json();
+          }
+        } catch (err) {
+          return { success: false, message: 'Google Sheet API সংযোগে সমস্যা: ' + err.message };
+        }
+      }
+
+      if (action === 'getData') {
+        const saved = localStorage.getItem('dcc_offline_config');
+        return { success: true, data: saved ? JSON.parse(saved) : {} };
+      } else if (action === 'saveSiteData') {
+        localStorage.setItem('dcc_offline_config', JSON.stringify(Object.assign({}, siteConfig, payloadObj.newData)));
+        return { success: true, message: 'লোকাল ব্রাউজারে সেভ হয়েছে! (Google Sheet-এ লাইভ সেভ করতে Admin > General ট্যাবে Web App URL দিন)' };
+      } else if (action === 'submitAppointment') {
+        const list = JSON.parse(localStorage.getItem('dcc_offline_appointments') || '[]');
+        list.unshift(Object.assign({ submittedAt: new Date().toLocaleString(), status: 'Pending' }, payloadObj.formData));
+        localStorage.setItem('dcc_offline_appointments', JSON.stringify(list));
+        return { success: true, message: 'ধন্যবাদ ' + payloadObj.formData.patientName + '! আপনার অ্যাপয়েন্টমেন্ট Admin Panel-এর Appointments লিস্ট ও ব্রাউজার স্টোরেজে সেভ হয়েছে (Google Sheet Web App URL যুক্ত থাকলে সরাসরি Google Sheet-এর Appointments ট্যাবেও যাবে)।' };
+      } else if (action === 'getAppointments') {
+        const list = JSON.parse(localStorage.getItem('dcc_offline_appointments') || '[]');
+        return { success: true, list: list };
+      }
+      return { success: false, message: 'Offline mode' };
+    }
+
+    window.onload = async function() {
+      const savedUrl = localStorage.getItem('dcc_script_api_url');
+      if (savedUrl && !siteConfig.scriptApiUrl) {
+        siteConfig.scriptApiUrl = savedUrl;
+      }
+      renderSite();
+
+      const res = await callBackend('getData', {});
+      if (res && res.success && res.data && Object.keys(res.data).length > 0) {
+        siteConfig = Object.assign(siteConfig, res.data);
+        if (res.data.departmentsJson) {
+          try {
+            const parsedDepts = JSON.parse(res.data.departmentsJson);
+            if (Array.isArray(parsedDepts) && parsedDepts.length > 0) departmentsData = parsedDepts;
+          } catch (e) {}
+        }
+        if (res.data.blogsJson) {
+          try {
+            const parsedBlogs = JSON.parse(res.data.blogsJson);
+            if (Array.isArray(parsedBlogs) && parsedBlogs.length > 0) blogsData = parsedBlogs;
+          } catch (e) {}
+        }
+        if (res.data.reviewsJson) {
+          try {
+            const parsedRev = JSON.parse(res.data.reviewsJson);
+            if (Array.isArray(parsedRev) && parsedRev.length > 0) reviewsData = parsedRev.slice(0, 4);
+          } catch (e) {}
+        }
+        renderSite();
+      }
+    };
+
+    function syncSeoMetadata() {
+      const cname = siteConfig.chamberName || "Dental Care & Cure Center";
+      const addr = siteConfig.address || "Shiromoni Bazar, Khanjahan Ali, Khulna";
+      const ph = siteConfig.phone || "01810338833";
+      document.title = `${cname} | Dental Clinic in Shiromoni Bazar, Khulna`;
+
+      let metaDesc = document.querySelector('meta[name="description"]');
+      if (!metaDesc) {
+        metaDesc = document.createElement('meta');
+        metaDesc.setAttribute('name', 'description');
+        document.head.appendChild(metaDesc);
+      }
+      metaDesc.setAttribute('content', `${cname} — Dental clinic at ${addr}. Digital RVG, painless Root Canal (RCT), scaling, crowns, braces & pediatric care. Call ${ph}.`);
+
+      const schemaEl = document.getElementById('clinic-schema-jsonld');
+      if (schemaEl) {
+        try {
+          const schemaObj = JSON.parse(schemaEl.textContent);
+          schemaObj.name = cname;
+          schemaObj.telephone = ph.startsWith('+') ? ph : `+88${ph.replace(/^0/, '')}`;
+          schemaObj.address.streetAddress = addr;
+          schemaObj.medicalSpecialty = departmentsData.map(d => d.name);
+          schemaEl.textContent = JSON.stringify(schemaObj, null, 2);
+        } catch (e) {}
+      }
+    }
+
+    function renderSite() {
+      syncSeoMetadata();
+      document.getElementById('nav-chamber-name').innerText = siteConfig.chamberName;
+      document.getElementById('footer-name').innerText = siteConfig.chamberName;
+      document.getElementById('about-heading').innerText = "Welcome to " + siteConfig.chamberName;
+      document.getElementById('live-notice-banner').innerText = siteConfig.noticeText || "";
+      document.getElementById('stat-years').innerText = siteConfig.statYears || "14+";
+      document.getElementById('stat-patients').innerText = siteConfig.statPatients || "15,000+";
+      document.getElementById('stat-depts').innerText = departmentsData.length;
+
+      document.getElementById('hero-title').innerText = siteConfig.heroTitle;
+      document.getElementById('hero-subtitle').innerText = siteConfig.heroSubtitle;
+      document.getElementById('about-image').src = siteConfig.aboutImg || imgLibrary.chairExam;
+      document.getElementById('about-desc').innerText = siteConfig.aboutDesc;
+      document.getElementById('contact-address').innerText = siteConfig.address;
+      document.getElementById('app-panel-address').innerText = siteConfig.address;
+      document.getElementById('contact-phone').innerText = siteConfig.phone;
+      document.getElementById('app-panel-phone').innerText = siteConfig.phone;
+      document.getElementById('contact-phone-link').href = "tel:" + siteConfig.phone.replace(/[^0-9+]/g, '');
+      document.getElementById('contact-hours').innerText = siteConfig.hours;
+      document.getElementById('app-panel-hours').innerText = siteConfig.hours;
+      document.getElementById('google-review-link-btn').href = siteConfig.googleReviewUrl || "https://www.google.com/maps";
+
+      const wa = siteConfig.whatsappUrl || "https://wa.me/8801810338833";
+      const fb = siteConfig.facebookUrl || "https://www.facebook.com";
+      const ig = siteConfig.instagramUrl || "https://www.instagram.com";
+      document.getElementById('social-wa').href = wa;
+      document.getElementById('floating-wa').href = wa;
+      document.getElementById('social-fb').href = fb;
+      document.getElementById('social-ig').href = ig;
+      document.getElementById('footer-wa').href = wa;
+      document.getElementById('footer-fb').href = fb;
+      document.getElementById('footer-ig').href = ig;
+
+      let sliders = (siteConfig.sliderImages || "").split(',').map(s => s.trim()).filter(s => s);
+      if (sliders.length === 0) sliders = default5Sliders;
+      
+      const sliderContainer = document.getElementById('slider-container');
+      const dotsContainer = document.getElementById('slider-dots');
+      sliderContainer.innerHTML = '';
+      dotsContainer.innerHTML = '';
+
+      sliders.forEach((imgUrl, idx) => {
+        sliderContainer.innerHTML += `<div class="slide ${idx === 0 ? 'active' : ''}"><img src="${imgUrl}" alt="${siteConfig.chamberName} dental care showcase ${idx+1} in Khulna" onerror="this.src='${dentalImgPool[idx % dentalImgPool.length]}'"></div>`;
+        dotsContainer.innerHTML += `<div class="dot ${idx === 0 ? 'active' : ''}" onclick="goToSlide(${idx})"></div>`;
+      });
+      startSlider();
+
+      renderDepartments();
+      syncAppointmentDeptDropdown();
+      renderBlogs();
+      renderDepartmentWiseGallery();
+      renderFooterReviews4();
+    }
+
+    function renderFooterReviews4() {
+      const container = document.getElementById('footer-reviews-container');
+      const list = (reviewsData && reviewsData.length > 0) ? reviewsData.slice(0, 4) : defaultReviews4;
+      container.innerHTML = list.map((rev) => {
+        const initials = (rev.name || "P").split(' ').map(w => w[0]).join('').substring(0, 2).toUpperCase();
+        const starsCount = Math.min(5, Math.max(1, parseInt(rev.rating, 10) || 5));
+        let starsHtml = '';
+        for (let s = 0; s < starsCount; s++) starsHtml += '<i class="fa-solid fa-star"></i>';
+        return `
+          <div class="review-card">
+            <div>
+              <div class="review-stars">${starsHtml}</div>
+              <p class="review-text">"${rev.text}"</p>
+            </div>
+            <div class="reviewer-info">
+              <div class="reviewer-avatar">${initials}</div>
+              <div>
+                <div class="reviewer-name">${rev.name}</div>
+                <div class="reviewer-tag">${rev.tag || 'Google Review'}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderDepartmentWiseGallery() {
+      const filterBar = document.getElementById('gallery-filter-bar');
+      const galleryContainer = document.getElementById('gallery-container');
+
+      let allItems = [];
+      departmentsData.forEach((dept, dIdx) => {
+        const list = Array.isArray(dept.photos) ? dept.photos : [];
+        list.forEach((rawPhoto, pIdx) => {
+          const p = normalizePhotoEntry(rawPhoto, dept.name, pIdx);
+          allItems.push({
+            deptName: dept.name,
+            url: p.url,
+            caption: p.caption,
+            fallback: dentalImgPool[(dIdx + pIdx) % dentalImgPool.length]
+          });
+        });
+      });
+
+      const filterNames = ["ALL", ...departmentsData.map(d => d.name)];
+      if (activeGalleryFilter !== "ALL" && !filterNames.includes(activeGalleryFilter)) {
+        activeGalleryFilter = "ALL";
+      }
+
+      filterBar.innerHTML = filterNames.map(name => {
+        const label = name === "ALL" ? "সব বিভাগ (All 8 Divisions)" : name;
+        return `<button type="button" class="gallery-filter-btn ${activeGalleryFilter === name ? 'active' : ''}" onclick="setGalleryFilter('${name.replace(/'/g, "\\'")}')">${label}</button>`;
+      }).join('');
+
+      const filtered = activeGalleryFilter === "ALL"
+        ? allItems
+        : allItems.filter(item => item.deptName === activeGalleryFilter);
+
+      galleryContainer.innerHTML = filtered.map((item) => `
+        <div class="gallery-card" onclick="openLightbox('${item.url}', '${item.deptName} — ${item.caption.replace(/'/g, "\\'")}')">
+          <img src="${item.url}" alt="${item.caption} - ${item.deptName} Khulna" loading="lazy" onerror="this.src='${item.fallback}'">
+          <div class="gallery-card-tag">
+            <div style="font-size:0.7rem; color:#7dd3fc;">${item.deptName}</div>
+            <div>${item.caption}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setGalleryFilter(filterName) {
+      activeGalleryFilter = filterName;
+      renderDepartmentWiseGallery();
+    }
+
+    function openLightbox(url, captionText) {
+      document.getElementById('lightbox-img').src = url;
+      document.getElementById('lightbox-caption').innerText = captionText || "";
+      document.getElementById('lightboxModal').style.display = 'flex';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').style.display = 'none';
+    }
+
+    function syncAppointmentDeptDropdown() {
+      const sel = document.getElementById('app-dept');
+      sel.innerHTML = `<option value="General Checkup & Digital RVG X-Ray">General Checkup & Digital RVG X-Ray</option>`;
+      departmentsData.forEach(d => {
+        sel.innerHTML += `<option value="${d.name}">${d.name}</option>`;
+      });
+    }
+
+    function filterDepartmentsBySearch() {
+      const q = document.getElementById('deptSearchInput').value.trim().toLowerCase();
+      if (!q) {
+        renderDepartments();
+        return;
+      }
+      const matchIdx = departmentsData.findIndex(d => 
+        d.name.toLowerCase().includes(q) || 
+        (d.tagline || '').toLowerCase().includes(q) ||
+        (d.description || '').toLowerCase().includes(q) ||
+        (d.subDepartments || []).some(sd => (sd.name || '').toLowerCase().includes(q) || (sd.desc || '').toLowerCase().includes(q)) ||
+        (d.procedures || []).some(p => p.toLowerCase().includes(q))
+      );
+      if (matchIdx !== -1) {
+        activeDeptIndex = matchIdx;
+        activeSubDeptIndex = 0;
+        renderDepartments();
+      }
+    }
+
+    function renderDepartments() {
+      if (activeDeptIndex >= departmentsData.length) activeDeptIndex = 0;
+      const tabsContainer = document.getElementById('dept-tabs-container');
+      tabsContainer.innerHTML = '';
+      departmentsData.forEach((dept, idx) => {
+        tabsContainer.innerHTML += `
+          <button class="dept-tab-btn ${idx === activeDeptIndex ? 'active' : ''}" onclick="selectDepartment(${idx})">
+            ${dept.name}
+          </button>
+        `;
+      });
+
+      const dept = departmentsData[activeDeptIndex];
+      const rawSubs = Array.isArray(dept.subDepartments) && dept.subDepartments.length > 0
+        ? dept.subDepartments
+        : [{ name: dept.name + " Care", desc: dept.tagline || "" }];
+      const subDepts = rawSubs.map((s, i) => normalizeSubDeptEntry(s, i));
+      if (activeSubDeptIndex >= subDepts.length) activeSubDeptIndex = 0;
+      const currentSub = subDepts[activeSubDeptIndex];
+
+      const subPillsHtml = subDepts.map((sd, sIdx) => `
+        <button type="button" class="subdept-pill ${sIdx === activeSubDeptIndex ? 'active' : ''}" onclick="selectSubDepartment(${sIdx})">
+          ${sd.name}
+        </button>
+      `).join('');
+
+      const procs = Array.isArray(dept.procedures) ? dept.procedures : [];
+      const rawPhotos = (Array.isArray(dept.photos) && dept.photos.length > 0) ? dept.photos : [imgLibrary.chairExam];
+      const photos = rawPhotos.map((p, i) => normalizePhotoEntry(p, dept.name, i));
+
+      let proceduresHtml = procs.map(proc => `
+        <li><i class="fa-solid fa-check-circle"></i> <span>${proc}</span></li>
+      `).join('');
+
+      let photosHtml = photos.map((photo, i) => `
+        <div class="dept-photo-item" onclick="openLightbox('${photo.url}', '${dept.name} — ${photo.caption.replace(/'/g, "\\'")}')">
+          <img src="${photo.url}" alt="${photo.caption} - ${dept.name} at ${siteConfig.chamberName} Khulna" loading="lazy" onerror="this.src='${dentalImgPool[i % dentalImgPool.length]}'">
+          <div class="dept-photo-caption">${photo.caption}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('dept-display-container').innerHTML = `
+        <div class="dept-header-info">
+          <div class="dept-title-area">
+            <h3><i class="fa-solid fa-tooth" style="color:var(--accent); margin-right:8px;"></i>${dept.name}</h3>
+            <div class="dept-tagline">${dept.tagline || ''}</div>
+          </div>
+          <a href="#appointment-section" onclick="preselectDept('${dept.name}')" class="btn-appointment">
+            <i class="fa-regular fa-calendar-check"></i> Book Consultation
+          </a>
+        </div>
+
+        <div class="subdept-box">
+          <div class="subdept-header">
+            <h4><i class="fa-solid fa-layer-group" style="color:var(--primary);"></i> ${dept.name} — অন্তর্ভুক্ত সাব-বিভাগসমূহ (${subDepts.length})</h4>
+          </div>
+          <div class="subdept-pills">${subPillsHtml}</div>
+          <div class="subdept-active-detail">
+            <strong>${currentSub.name}:</strong> ${currentSub.desc || dept.tagline}
+          </div>
+        </div>
+
+        <div class="dept-body-grid">
+          <div class="dept-overview">
+            <h4><i class="fa-solid fa-notes-medical"></i> Department Overview</h4>
+            <p>${dept.description}</p>
+          </div>
+          <div class="dept-procedures">
+            <h4><i class="fa-solid fa-list-check"></i> Key Clinical Procedures</h4>
+            <ul class="procedure-list">
+              ${proceduresHtml}
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="dept-gallery-title"><i class="fa-solid fa-images"></i> ${dept.name} — Related Work Photos (${photos.length})</h4>
+          <div class="dept-photos-grid">
+            ${photosHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectDepartment(index) {
+      activeDeptIndex = index;
+      activeSubDeptIndex = 0;
+      renderDepartments();
+    }
+
+    function selectSubDepartment(subIdx) {
+      activeSubDeptIndex = subIdx;
+      renderDepartments();
+    }
+
+    function preselectDept(deptName) {
+      const sel = document.getElementById('app-dept');
+      for (let i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value.toLowerCase() === deptName.toLowerCase()) {
+          sel.selectedIndex = i;
+          break;
+        }
+      }
+    }
+
+    function renderBlogs() {
+      const container = document.getElementById('blog-container');
+      container.innerHTML = '';
+      blogsData.forEach((post, idx) => {
+        const imgSrc = post.image || dentalImgPool[idx % dentalImgPool.length];
+        container.innerHTML += `
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="${imgSrc}" alt="${post.title} - ${siteConfig.chamberName} Dental Blog" loading="lazy" onerror="this.src='${dentalImgPool[idx % dentalImgPool.length]}'">
+              <span class="blog-badge">${post.category}</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fa-solid fa-user-doctor"></i> Dental Care & Cure Center</span>
+                <span><i class="fa-solid fa-heart-pulse"></i> Health Awareness</span>
+              </div>
+              <h3>${post.title}</h3>
+              <p>${post.summary}</p>
+              <button type="button" class="read-more-btn" onclick="openBlogModal(${idx})">
+                সম্পূর্ণ লেখা পড়ুন (Read Full Article) <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      });
+    }
+
+    function openBlogModal(idx) {
+      const post = blogsData[idx];
+      document.getElementById('modal-blog-img').src = post.image || dentalImgPool[idx % dentalImgPool.length];
+      document.getElementById('modal-blog-cat').innerText = post.category;
+      document.getElementById('modal-blog-title').innerText = post.title;
+      document.getElementById('modal-blog-content').innerText = post.fullText;
+      document.getElementById('blogModal').style.display = 'flex';
+    }
+
+    function closeBlogModal() { document.getElementById('blogModal').style.display = 'none'; }
+
+    async function handleAppointmentSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('appSubmitBtn');
+      const originalHtml = btn.innerHTML;
+      btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Booking Appointment...';
+      btn.disabled = true;
+
+      const formData = {
+        patientName: document.getElementById('app-name').value.trim(),
+        phone: document.getElementById('app-phone').value.trim(),
+        age: document.getElementById('app-age').value.trim(),
+        gender: document.getElementById('app-gender').value,
+        department: document.getElementById('app-dept').value,
+        date: document.getElementById('app-date').value,
+        timeSlot: document.getElementById('app-time').value,
+        notes: document.getElementById('app-notes').value.trim()
+      };
+
+      const res = await callBackend('submitAppointment', { formData });
+      btn.innerHTML = originalHtml;
+      btn.disabled = false;
+      alert(res.message);
+      if (res.success) {
+        document.getElementById('bookingForm').reset();
+        document.getElementById('app-date').value = todayStr;
+      }
+    }
+
+    function showSlide(index) {
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.dot');
+      if (!slides.length) return;
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach(s => s.classList.remove('active'));
+      dots.forEach(d => d.classList.remove('active'));
+      slides[currentSlide].classList.add('active');
+      if (dots[currentSlide]) dots[currentSlide].classList.add('active');
+    }
+
+    function moveSlide(step) { showSlide(currentSlide + step); startSlider(); }
+    function goToSlide(idx) { showSlide(idx); startSlider(); }
+    function startSlider() {
+      clearInterval(slideInterval);
+      slideInterval = setInterval(() => { showSlide(currentSlide + 1); }, 4500);
+    }
+
+    function toggleMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+    function closeMenu() { document.getElementById('navLinks').classList.remove('show'); }
+
+    // === Admin Login Gate (Email + Password Entered Twice) ===
+    function openLoginModal() {
+      document.getElementById('loginErrorBox').style.display = 'none';
+      document.getElementById('loginErrorBox').innerText = '';
+      document.getElementById('login-email').value = '';
+      document.getElementById('login-pass1').value = '';
+      document.getElementById('login-pass2').value = '';
+      document.getElementById('loginModal').style.display = 'flex';
+    }
+
+    function fillDemoCredentials() {
+      const mail = siteConfig.adminEmail || 'admin@dentalcare.com';
+      const pass = siteConfig.adminPassword || 'admin123';
+      document.getElementById('login-email').value = mail;
+      document.getElementById('login-pass1').value = pass;
+      document.getElementById('login-pass2').value = pass;
+      document.getElementById('loginErrorBox').style.display = 'none';
+    }
+
+    function closeLoginModal() { document.getElementById('loginModal').style.display = 'none'; }
+
+    function showLoginError(msg) {
+      const box = document.getElementById('loginErrorBox');
+      box.innerText = msg;
+      box.style.display = 'block';
+    }
+
+    function verifyAdminLogin(e) {
+      e.preventDefault();
+      const emailInput = document.getElementById('login-email').value.trim().toLowerCase();
+      const p1 = document.getElementById('login-pass1').value;
+      const p2 = document.getElementById('login-pass2').value;
+
+      const expectedEmail = (siteConfig.adminEmail || 'admin@dentalcare.com').trim().toLowerCase();
+      const expectedPass = siteConfig.adminPassword || 'admin123';
+
+      if (emailInput !== expectedEmail) {
+        showLoginError('ইমেইল সঠিক নয়! সঠিক অ্যাডমিন ইমেইল লিখুন।');
+        return;
+      }
+      if (p1 !== p2) {
+        showLoginError('দুটি পাসওয়ার্ড এক নয়! ১ম ও ২য় উভয় ঘরে একই পাসওয়ার্ড দিন।');
+        return;
+      }
+      if (p1 !== expectedPass) {
+        showLoginError('পাসওয়ার্ড সঠিক নয়! আবার চেষ্টা করুন।');
+        return;
+      }
+
+      verifiedAuth = { email: emailInput, pass1: p1, pass2: p2, isAuthenticated: true };
+      closeLoginModal();
+      openAdminPanel();
+    }
+
+    function logoutAdmin() {
+      verifiedAuth = { email: "", pass1: "", pass2: "", isAuthenticated: false };
+      closeAdmin();
+    }
+
+    function switchAdminTab(tabId, btnEl) {
+      document.querySelectorAll('.admin-tab-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.admin-tab-pill').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btnEl.classList.add('active');
+    }
+
+    function renderAdminReviewsEditor() {
+      const box = document.getElementById('admin-reviews-editor-list');
+      const list = (reviewsData && reviewsData.length > 0) ? reviewsData.slice(0, 4) : defaultReviews4;
+      while (list.length < 4) list.push(defaultReviews4[list.length]);
+
+      box.innerHTML = list.slice(0, 4).map((r, i) => `
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:10px; padding:12px; margin-bottom:12px;">
+          <div style="font-weight:700; color:var(--primary-dark); margin-bottom:8px;">Google Review #${i + 1}</div>
+          <div class="form-row-2">
+            <div class="form-group" style="margin-bottom:8px;">
+              <label>Reviewer Name (রোগীর নাম):</label>
+              <input type="text" id="rev-name-${i}" value="${(r.name || '').replace(/"/g, '&quot;')}">
+            </div>
+            <div class="form-group" style="margin-bottom:8px;">
+              <label>Source / Treatment Tag:</label>
+              <input type="text" id="rev-tag-${i}" value="${(r.tag || 'Google Review').replace(/"/g, '&quot;')}">
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label>Review Comment (গুগলের আসল রিভিউ লেখা):</label>
+            <textarea rows="2" id="rev-text-${i}">${r.text || ''}</textarea>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function collectAdminReviews4() {
+      const collected = [];
+      for (let i = 0; i < 4; i++) {
+        const nameEl = document.getElementById(`rev-name-${i}`);
+        const tagEl = document.getElementById(`rev-tag-${i}`);
+        const textEl = document.getElementById(`rev-text-${i}`);
+        if (nameEl && textEl) {
+          collected.push({
+            name: nameEl.value.trim() || `Patient ${i + 1}`,
+            tag: tagEl ? (tagEl.value.trim() || "Google Review") : "Google Review",
+            rating: 5,
+            text: textEl.value.trim()
+          });
+        }
+      }
+      return collected;
+    }
+
+    function openAdminPanel() {
+      if (!verifiedAuth.isAuthenticated) {
+        openLoginModal();
+        return;
+      }
+
+      document.getElementById('in-noticeText').value = siteConfig.noticeText || "";
+      document.getElementById('in-statYears').value = siteConfig.statYears || "14+";
+      document.getElementById('in-statPatients').value = siteConfig.statPatients || "15,000+";
+      document.getElementById('in-scriptApiUrl').value = getActiveApiUrl();
+      document.getElementById('in-chamberName').value = siteConfig.chamberName;
+      document.getElementById('in-whatsappUrl').value = siteConfig.whatsappUrl || "https://wa.me/8801810338833";
+      document.getElementById('in-facebookUrl').value = siteConfig.facebookUrl || "";
+      document.getElementById('in-instagramUrl').value = siteConfig.instagramUrl || "";
+      document.getElementById('in-heroTitle').value = siteConfig.heroTitle;
+      document.getElementById('in-heroSubtitle').value = siteConfig.heroSubtitle;
+      document.getElementById('in-aboutImg').value = siteConfig.aboutImg;
+      document.getElementById('in-aboutDesc').value = siteConfig.aboutDesc;
+      document.getElementById('in-sliderImages').value = siteConfig.sliderImages;
+      document.getElementById('in-address').value = siteConfig.address;
+      document.getElementById('in-phone').value = siteConfig.phone;
+      document.getElementById('in-hours').value = siteConfig.hours;
+      document.getElementById('in-googleReviewUrl').value = siteConfig.googleReviewUrl || "https://www.google.com/maps";
+      document.getElementById('in-newEmail').value = "";
+      document.getElementById('in-newPass').value = "";
+
+      refreshAdminDeptDropdown();
+      refreshAdminBlogDropdown();
+      renderAdminReviewsEditor();
+      fetchAdminAppointments();
+
+      document.getElementById('adminModal').style.display = 'flex';
+    }
+
+    async function fetchAdminAppointments() {
+      const container = document.getElementById('appointments-list-container');
+      container.innerHTML = '<p style="color:var(--primary);"><i class="fa-solid fa-spinner fa-spin"></i> Loading appointments...</p>';
+      const res = await callBackend('getAppointments', { authPayload: verifiedAuth });
+      if (!res || !res.success) {
+        container.innerHTML = `<p style="color:#b91c1c;">${res ? res.message : 'Could not load appointments'}</p>`;
+        return;
+      }
+      if (!res.list || res.list.length === 0) {
+        container.innerHTML = '<p style="color:var(--text-muted);">এখনো কোনো অনলাইন অ্যাপয়েন্টমেন্ট জমা পড়েনি।</p>';
+        return;
+      }
+
+      let rowsHtml = res.list.map(item => `
+        <tr>
+          <td><strong>${item.patientName}</strong><br><small>${item.age} yrs, ${item.gender}</small></td>
+          <td><a href="tel:${item.phone}">${item.phone}</a></td>
+          <td>${item.department}</td>
+          <td>${item.date}<br><small>${item.timeSlot}</small></td>
+          <td>${item.notes || '-'}</td>
+          <td>
+            <select onchange="changeAppStatus(${item.rowIndex || 0}, this.value)" style="padding:4px; border-radius:4px;">
+              <option value="Pending" ${item.status === 'Pending' ? 'selected' : ''}>Pending</option>
+              <option value="Confirmed" ${item.status === 'Confirmed' ? 'selected' : ''}>Confirmed</option>
+              <option value="Completed" ${item.status === 'Completed' ? 'selected' : ''}>Completed</option>
+            </select>
+          </td>
+        </tr>
+      `).join('');
+
+      container.innerHTML = `
+        <table class="app-table">
+          <thead>
+            <tr>
+              <th>Patient</th>
+              <th>Mobile</th>
+              <th>Department</th>
+              <th>Date & Time</th>
+              <th>Notes</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+      `;
+    }
+
+    async function changeAppStatus(rowIndex, status) {
+      if (!rowIndex) return;
+      await callBackend('updateAppointmentStatus', { rowIndex, status, authPayload: verifiedAuth });
+    }
+
+    function refreshAdminDeptDropdown() {
+      const deptSelect = document.getElementById('admin-dept-select');
+      deptSelect.innerHTML = '';
+      departmentsData.forEach((d, idx) => {
+        deptSelect.innerHTML += `<option value="${idx}">${d.name}</option>`;
+      });
+      loadDeptToAdminForm();
+    }
+
+    function loadDeptToAdminForm() {
+      const idx = document.getElementById('admin-dept-select').value;
+      const d = departmentsData[idx];
+      if (!d) return;
+      document.getElementById('in-deptName').value = d.name;
+      document.getElementById('in-deptTagline').value = d.tagline || "";
+      const subLines = (d.subDepartments || []).map((s, i) => {
+        const obj = normalizeSubDeptEntry(s, i);
+        return obj.desc ? `${obj.name} | ${obj.desc}` : obj.name;
+      });
+      document.getElementById('in-deptSubDepts').value = subLines.join("\n");
+      document.getElementById('in-deptDesc').value = d.description || "";
+      document.getElementById('in-deptProcs').value = (d.procedures || []).join("\n");
+      const formattedPhotos = (d.photos || []).map((p, i) => {
+        const obj = normalizePhotoEntry(p, d.name, i);
+        return `${obj.url} | ${obj.caption}`;
+      });
+      document.getElementById('in-deptPhotos').value = formattedPhotos.join("\n");
+    }
+
+    function parseAdminPhotoLines(rawText, deptName) {
+      const tokens = rawText.split(/\n|,/).map(s => s.trim()).filter(s => s);
+      return tokens.map((tok, i) => normalizePhotoEntry(tok, deptName, i));
+    }
+
+    function applyDeptAdminEdit() {
+      const idx = document.getElementById('admin-dept-select').value;
+      const deptNameVal = document.getElementById('in-deptName').value.trim() || "Department";
+      const subRawLines = document.getElementById('in-deptSubDepts').value.split('\n').map(s => s.trim()).filter(s => s);
+      const parsedSubs = subRawLines.map((line, i) => normalizeSubDeptEntry(line, i));
+
+      departmentsData[idx] = {
+        id: departmentsData[idx].id || "dept-" + Date.now(),
+        name: deptNameVal,
+        tagline: document.getElementById('in-deptTagline').value.trim(),
+        subDepartments: parsedSubs.length > 0 ? parsedSubs : [{ name: deptNameVal, desc: "" }],
+        description: document.getElementById('in-deptDesc').value.trim(),
+        procedures: document.getElementById('in-deptProcs').value.split('\n').map(s => s.trim()).filter(s => s),
+        photos: parseAdminPhotoLines(document.getElementById('in-deptPhotos').value, deptNameVal)
+      };
+      refreshAdminDeptDropdown();
+      document.getElementById('admin-dept-select').value = idx;
+      alert("Department & Sub-Departments updated! নিচে 'Save & Publish All Updates' বাটনে ক্লিক করে সেভ করুন।");
+    }
+
+    function addNewDepartment() {
+      const newDept = {
+        id: "dept-" + Date.now(),
+        name: "New Dental Department",
+        tagline: "Specialized Dental Care & Treatment",
+        subDepartments: [{ name: "General Care", desc: "বিভাগের প্রাথমিক চিকিৎসা ও পরামর্শ।" }],
+        description: "Write detailed clinical overview of this department here.",
+        procedures: ["Clinical Examination & Diagnosis", "Specialized Treatment Procedure"],
+        photos: [photoObj(imgLibrary.chairExam, "New Department Clinical View")]
+      };
+      departmentsData.push(newDept);
+      refreshAdminDeptDropdown();
+      document.getElementById('admin-dept-select').value = departmentsData.length - 1;
+      loadDeptToAdminForm();
+      alert("নতুন ডিপার্টমেন্ট যোগ হয়েছে! তথ্য লিখে 'Update This Department' এবং নিচে 'Save & Publish' করুন।");
+    }
+
+    function deleteCurrentDepartment() {
+      if (departmentsData.length <= 1) {
+        alert("কমপক্ষে ১টি ডিপার্টমেন্ট রাখতে হবে!");
+        return;
+      }
+      const idx = document.getElementById('admin-dept-select').value;
+      if (confirm("আপনি কি নিশ্চিতভাবে '" + departmentsData[idx].name + "' ডিপার্টমেন্টটি মুছে ফেলতে চান?")) {
+        departmentsData.splice(idx, 1);
+        refreshAdminDeptDropdown();
+        alert("ডিপার্টমেন্ট মুছে ফেলা হয়েছে! স্থায়ী করতে নিচে 'Save & Publish' ক্লিক করুন।");
+      }
+    }
+
+    function refreshAdminBlogDropdown() {
+      const blogSelect = document.getElementById('admin-blog-select');
+      blogSelect.innerHTML = '';
+      blogsData.forEach((b, idx) => {
+        blogSelect.innerHTML += `<option value="${idx}">${idx + 1}. ${b.title.substring(0, 48)}...</option>`;
+      });
+      loadBlogToAdminForm();
+    }
+
+    function loadBlogToAdminForm() {
+      const idx = document.getElementById('admin-blog-select').value;
+      const b = blogsData[idx];
+      if (!b) return;
+      document.getElementById('in-blogCategory').value = b.category || "";
+      document.getElementById('in-blogTitle').value = b.title || "";
+      document.getElementById('in-blogImage').value = b.image || "";
+      document.getElementById('in-blogSummary').value = b.summary || "";
+      document.getElementById('in-blogFullText').value = b.fullText || "";
+    }
+
+    function applyBlogAdminEdit() {
+      const idx = document.getElementById('admin-blog-select').value;
+      blogsData[idx] = {
+        category: document.getElementById('in-blogCategory').value.trim(),
+        title: document.getElementById('in-blogTitle').value.trim(),
+        image: document.getElementById('in-blogImage').value.trim(),
+        summary: document.getElementById('in-blogSummary').value.trim(),
+        fullText: document.getElementById('in-blogFullText').value.trim()
+      };
+      refreshAdminBlogDropdown();
+      document.getElementById('admin-blog-select').value = idx;
+      alert("Blog post updated! স্থায়ীভাবে সেভ করতে নিচে 'Save & Publish' ক্লিক করুন।");
+    }
+
+    function addNewBlogPost() {
+      blogsData.push({
+        category: "Dental Awareness",
+        title: "নতুন সচেতনতামূলক ব্লগ শিরোনাম",
+        image: imgLibrary.chairExam,
+        summary: "সংক্ষিপ্ত সারমর্ম এখানে লিখুন...",
+        fullText: "বিস্তারিত সচেতনতামূলক লেখা এখানে লিখুন..."
+      });
+      refreshAdminBlogDropdown();
+      document.getElementById('admin-blog-select').value = blogsData.length - 1;
+      loadBlogToAdminForm();
+      alert("নতুন ব্লগ পোস্ট যোগ হয়েছে! তথ্য লিখে 'Update This Post' এবং নিচে 'Save & Publish' করুন।");
+    }
+
+    function deleteCurrentBlogPost() {
+      if (blogsData.length <= 1) {
+        alert("কমপক্ষে ১টি ব্লগ পোস্ট রাখতে হবে!");
+        return;
+      }
+      const idx = document.getElementById('admin-blog-select').value;
+      if (confirm("আপনি কি এই ব্লগ লেখাটি মুছে ফেলতে চান?")) {
+        blogsData.splice(idx, 1);
+        refreshAdminBlogDropdown();
+        alert("ব্লগ পোস্ট মুছে ফেলা হয়েছে! স্থায়ী করতে নিচে 'Save & Publish' ক্লিক করুন।");
+      }
+    }
+
+    function closeAdmin() { document.getElementById('adminModal').style.display = 'none'; }
+
+    async function saveChanges() {
+      if (!verifiedAuth.isAuthenticated) {
+        openLoginModal();
+        return;
+      }
+
+      const btn = document.getElementById('saveBtn');
+      btn.innerText = "Saving updates to Google Sheet, please wait...";
+      btn.disabled = true;
+
+      const apiUrlInput = document.getElementById('in-scriptApiUrl').value.trim();
+      if (apiUrlInput) {
+        localStorage.setItem('dcc_script_api_url', apiUrlInput);
+      }
+
+      const updatedReviews4 = collectAdminReviews4();
+      const newEmailVal = document.getElementById('in-newEmail').value.trim();
+      const newPassVal = document.getElementById('in-newPass').value;
+
+      const updatedData = {
+        scriptApiUrl: apiUrlInput,
+        googleReviewUrl: document.getElementById('in-googleReviewUrl').value.trim(),
+        noticeText: document.getElementById('in-noticeText').value.trim(),
+        statYears: document.getElementById('in-statYears').value.trim(),
+        statPatients: document.getElementById('in-statPatients').value.trim(),
+        chamberName: document.getElementById('in-chamberName').value,
+        whatsappUrl: document.getElementById('in-whatsappUrl').value.trim(),
+        facebookUrl: document.getElementById('in-facebookUrl').value.trim(),
+        instagramUrl: document.getElementById('in-instagramUrl').value.trim(),
+        heroTitle: document.getElementById('in-heroTitle').value,
+        heroSubtitle: document.getElementById('in-heroSubtitle').value,
+        aboutImg: document.getElementById('in-aboutImg').value,
+        aboutDesc: document.getElementById('in-aboutDesc').value,
+        sliderImages: document.getElementById('in-sliderImages').value,
+        address: document.getElementById('in-address').value,
+        phone: document.getElementById('in-phone').value,
+        hours: document.getElementById('in-hours').value,
+        departmentsJson: JSON.stringify(departmentsData),
+        blogsJson: JSON.stringify(blogsData),
+        reviewsJson: JSON.stringify(updatedReviews4),
+        newPassword: newPassVal
+      };
+
+      const authPayload = {
+        email: verifiedAuth.email,
+        pass1: verifiedAuth.pass1,
+        pass2: verifiedAuth.pass2,
+        newEmail: newEmailVal
+      };
+
+      const res = await callBackend('saveSiteData', { newData: updatedData, authPayload: authPayload });
+      btn.innerHTML = '<i class="fa-solid fa-cloud-arrow-up"></i> Save & Publish All Updates to Google Sheet';
+      btn.disabled = false;
+      alert(res.message);
+
+      if (res.success) {
+        siteConfig = Object.assign(siteConfig, updatedData);
+        reviewsData = updatedReviews4;
+        if (newEmailVal) {
+          siteConfig.adminEmail = newEmailVal.toLowerCase();
+          verifiedAuth.email = newEmailVal.toLowerCase();
+        }
+        if (newPassVal) {
+          siteConfig.adminPassword = newPassVal;
+          verifiedAuth.pass1 = newPassVal;
+          verifiedAuth.pass2 = newPassVal;
+        }
+        renderSite();
+        closeAdmin();
+      }
+    }
+  </script>
+</body>
+</html>
