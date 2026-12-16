@@ -53,7 +53,7 @@
           "Saturday",
           "Sunday"
         ],
-        "opens": "16:00",
+        "opens": "10:00",
         "closes": "21:00"
       }
     ],
@@ -1406,7 +1406,7 @@
       <span class="status-dot" id="status-dot"></span>
       <span id="status-text">Checking Chamber Status...</span>
     </span>
-    <span id="live-notice-banner">📢 প্রতিদিন বিকাল ৪:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833</span>
+    <span id="live-notice-banner">📢 প্রতিদিন সকাল ১০:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833</span>
   </div>
 
   <!-- Header -->
@@ -1573,7 +1573,7 @@
             <ul class="app-highlight-list">
               <li>
                 <i class="fa-solid fa-clock"></i>
-                <div><strong>Chamber Hours:</strong><br><span id="app-panel-hours">Everyday 4:00 PM – 9:00 PM</span></div>
+                <div><strong>Chamber Hours:</strong><br><span id="app-panel-hours">Everyday 10:00 AM – 9:00 PM</span></div>
               </li>
               <li>
                 <i class="fa-solid fa-phone-volume"></i>
@@ -1630,9 +1630,9 @@
               <div class="form-group">
                 <label>Preferred Time Slot (সময়)</label>
                 <select id="app-time">
-                  <option value="Afternoon (4:00 PM - 6:00 PM)">Afternoon (4:00 PM - 6:00 PM)</option>
-                  <option value="Evening (6:00 PM - 8:00 PM)">Evening (6:00 PM - 8:00 PM)</option>
-                  <option value="Night (8:00 PM - 9:00 PM)">Night (8:00 PM - 9:00 PM)</option>
+                  <option value="Morning (10:00 AM - 1:00 PM)">Morning (10:00 AM - 1:00 PM)</option>
+                  <option value="Afternoon (1:00 PM - 5:00 PM)">Afternoon (1:00 PM - 5:00 PM)</option>
+                  <option value="Evening (5:00 PM - 9:00 PM)">Evening (5:00 PM - 9:00 PM)</option>
                 </select>
               </div>
             </div>
@@ -1675,7 +1675,7 @@
         <div class="contact-card">
           <i class="fa-solid fa-clock"></i>
           <h4>Visiting Hours</h4>
-          <p id="contact-hours">Everyday: 4:00 PM – 9:00 PM (প্রতিদিন বিকাল ৪:০০ টা - রাত ৯:০০ টা)</p>
+          <p id="contact-hours">Everyday: 10:00 AM – 9:00 PM (প্রতিদিন সকাল ১০:০০ টা - রাত ৯:০০ টা)</p>
         </div>
 
         <div class="contact-card">
@@ -1723,8 +1723,7 @@
           <a id="footer-ig" href="https://www.instagram.com" target="_blank" class="social-icon-btn bg-instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
         </div>
         <p>&copy; <span id="year"></span> <span id="footer-name">Dental Care & Cure Center</span> — Shiromoni Bazar, Khulna. All Rights Reserved.</p>
-        <p style="font-size: 0.9rem; color: #cbd5e1; margin-top: 5px;">দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে চিকিৎসা সেবা দিয়ে যাচ্ছে | যোগাযোগ: 01810338833</p>
-        <button type="button" class="admin-trigger" onclick="openLoginModal()"><i class="fa-solid fa-lock"></i> Admin Login</button>
+        <p id="secret-admin-trigger" style="font-size: 0.9rem; color: #cbd5e1; margin-top: 5px; user-select: none;">দীর্ঘ ১৪ বছর ধরে শিরোমনি বাজারে চিকিৎসা সেবা দিয়ে যাচ্ছে | যোগাযোগ: 01810338833</p>
       </div>
     </div>
   </footer>
@@ -1749,7 +1748,7 @@
     </div>
   </div>
 
-  <!-- Admin Login Modal (Email + Password Entered Twice) -->
+  <!-- Private Admin Security Login Modal (Zero Auto-Fill, Zero Exposed Credentials) -->
   <div class="modal" id="loginModal">
     <div class="modal-content login-box-content">
       <button type="button" class="close-modal" onclick="closeLoginModal()">&times;</button>
@@ -1757,41 +1756,37 @@
         <div style="width:54px; height:54px; border-radius:50%; background:#e0f2fe; color:var(--primary); display:inline-flex; align-items:center; justify-content:center; font-size:1.5rem; margin-bottom:10px;">
           <i class="fa-solid fa-user-shield"></i>
         </div>
-        <h2 style="color:var(--primary-dark); font-size:1.45rem;">Admin Security Login</h2>
-        <p style="color:var(--text-muted); font-size:0.86rem;">ইমেইল ও পাসওয়ার্ড ২ বার দিয়ে লগইন করুন</p>
+        <h2 style="color:var(--primary-dark); font-size:1.45rem;">Restricted Admin Access</h2>
+        <p style="color:var(--text-muted); font-size:0.86rem;">শুধুমাত্র অনুমোদিত অ্যাডমিনের জন্য — ইমেইল, ২ বার পাসওয়ার্ড ও সিকিউরিটি PIN দিন</p>
       </div>
 
       <div id="loginErrorBox" class="login-error-msg"></div>
 
-      <form id="adminLoginForm" onsubmit="verifyAdminLogin(event)">
+      <form id="adminLoginForm" autocomplete="off" onsubmit="verifyAdminLogin(event)">
         <div class="form-group">
-          <label><i class="fa-solid fa-envelope"></i> Admin Email (মেইল):</label>
-          <input type="email" id="login-email" required placeholder="admin@dentalcare.com">
+          <label><i class="fa-solid fa-envelope"></i> Admin Email:</label>
+          <input type="email" id="login-email" autocomplete="off" required placeholder="Enter authorized admin email">
         </div>
 
         <div class="form-group">
-          <label><i class="fa-solid fa-key"></i> Password — 1st Entry (পাসওয়ার্ড - ১ম বার):</label>
-          <input type="password" id="login-pass1" required placeholder="Enter password">
+          <label><i class="fa-solid fa-key"></i> Password (1st Entry):</label>
+          <input type="password" id="login-pass1" autocomplete="new-password" required placeholder="Enter admin password">
         </div>
 
         <div class="form-group">
-          <label><i class="fa-solid fa-key"></i> Confirm Password — 2nd Entry (পাসওয়ার্ড - ২য় বার):</label>
-          <input type="password" id="login-pass2" required placeholder="Re-enter same password">
+          <label><i class="fa-solid fa-key"></i> Confirm Password (2nd Entry):</label>
+          <input type="password" id="login-pass2" autocomplete="new-password" required placeholder="Re-enter same password">
         </div>
 
-        <button type="submit" class="btn-save">
-          <i class="fa-solid fa-right-to-bracket"></i> Verify & Open Admin Panel
+        <div class="form-group">
+          <label><i class="fa-solid fa-shield-halved"></i> Security PIN:</label>
+          <input type="password" id="login-pin" autocomplete="new-password" maxlength="8" required placeholder="Enter security PIN">
+        </div>
+
+        <button type="submit" id="loginSubmitBtn" class="btn-save">
+          <i class="fa-solid fa-lock-open"></i> Authenticate & Open Admin Panel
         </button>
       </form>
-
-      <div style="margin-top:14px; padding-top:12px; border-top:1px dashed #cbd5e1; text-align:center;">
-        <p style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">
-          Default Mail: <strong>admin@dentalcare.com</strong> | Default Pass: <strong>admin123</strong>
-        </p>
-        <button type="button" onclick="fillDemoCredentials()" style="background:#f1f5f9; color:var(--primary-dark); border:1px solid #cbd5e1; padding:5px 12px; border-radius:6px; font-size:0.8rem; font-weight:600; cursor:pointer; font-family:inherit;">
-          <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Fill Test Credentials (2x Pass)
-        </button>
-      </div>
     </div>
   </div>
 
@@ -1810,6 +1805,7 @@
         <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-depts', this)"><i class="fa-solid fa-tooth"></i> Departments & Sub-Depts</button>
         <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-blogs', this)"><i class="fa-solid fa-newspaper"></i> Blog Posts</button>
         <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-reviews', this)"><i class="fa-brands fa-google"></i> Google Reviews (4)</button>
+        <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-theme', this)"><i class="fa-solid fa-palette"></i> Theme Color</button>
         <button type="button" class="admin-tab-pill" onclick="switchAdminTab('tab-security', this)"><i class="fa-solid fa-key"></i> Security</button>
       </div>
 
@@ -1995,18 +1991,62 @@
         </div>
       </div>
 
-      <!-- TAB 6: Security Credentials -->
+      <!-- TAB 6: Theme Color Customizer -->
+      <div id="tab-theme" class="admin-tab-pane">
+        <div class="admin-section-box">
+          <h4><i class="fa-solid fa-palette"></i> Website Theme Color Settings (থিম কালার পরিবর্তন করুন)</h4>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">
+            নিচের রেডিমেড কালার প্রিসেট বেছে নিন অথবা কাস্টম কালার পিকার দিয়ে আপনার পছন্দমতো থিম কালার সেট করে সেভ করুন।
+          </p>
+
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;">
+            <button type="button" class="btn-sub-action" style="background:#0b4f9f;" onclick="applyThemePreset('#0b4f9f', '#073670', '#00b4d8', '#f4f8fc')">Royal Blue & Cyan (Default)</button>
+            <button type="button" class="btn-sub-action" style="background:#0f766e;" onclick="applyThemePreset('#0f766e', '#115e59', '#14b8a6', '#f0fdfa')">Emerald Medical Teal</button>
+            <button type="button" class="btn-sub-action" style="background:#881337;" onclick="applyThemePreset('#881337', '#4c0519', '#e11d48', '#fff1f2')">Classic Maroon & Rose</button>
+            <button type="button" class="btn-sub-action" style="background:#3730a3;" onclick="applyThemePreset('#3730a3', '#1e1b4b', '#6366f1', '#eef2ff')">Deep Indigo & Violet</button>
+            <button type="button" class="btn-sub-action" style="background:#1e3a8a;" onclick="applyThemePreset('#1e3a8a', '#172554', '#0284c7', '#f0f9ff')">Navy & Sky Blue</button>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Primary Theme Color (মূল রঙ):</label>
+              <input type="color" id="in-themePrimary" value="#0b4f9f" oninput="previewThemeColors()" style="height:44px; padding:4px; cursor:pointer;">
+            </div>
+            <div class="form-group">
+              <label>Dark Header / Footer Color (গাঢ় রঙ):</label>
+              <input type="color" id="in-themeDark" value="#073670" oninput="previewThemeColors()" style="height:44px; padding:4px; cursor:pointer;">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Accent / Highlight Color (হাইলাইট রঙ):</label>
+              <input type="color" id="in-themeAccent" value="#00b4d8" oninput="previewThemeColors()" style="height:44px; padding:4px; cursor:pointer;">
+            </div>
+            <div class="form-group">
+              <label>Light Section Background (হালকা ব্যাকগ্রাউন্ড):</label>
+              <input type="color" id="in-themeBgLight" value="#f4f8fc" oninput="previewThemeColors()" style="height:44px; padding:4px; cursor:pointer;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 7: Security Credentials -->
       <div id="tab-security" class="admin-tab-pane">
         <div class="admin-section-box" style="background:#fef2f2; border-color:#fecaca;">
-          <h4><i class="fa-solid fa-key" style="color:#b91c1c;"></i> Change Admin Email or Password</h4>
+          <h4><i class="fa-solid fa-key" style="color:#b91c1c;"></i> Change Admin Email, Password or Security PIN</h4>
+          <div class="form-group">
+            <label>New Admin Email (ঐচ্ছিক):</label>
+            <input type="email" id="in-newEmail" placeholder="Leave blank to keep current">
+          </div>
           <div class="form-row-2">
-            <div class="form-group" style="margin-bottom:0;">
-              <label>New Admin Email (ঐচ্ছিক):</label>
-              <input type="email" id="in-newEmail" placeholder="Leave blank to keep current">
-            </div>
             <div class="form-group" style="margin-bottom:0;">
               <label>New Password (ঐচ্ছিক):</label>
               <input type="password" id="in-newPass" placeholder="Leave blank to keep current">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label>New Security PIN (ঐচ্ছিক):</label>
+              <input type="password" id="in-newPin" maxlength="8" placeholder="Leave blank to keep current">
             </div>
           </div>
         </div>
@@ -2022,7 +2062,7 @@
     // নিচের কোটেশনের ভেতরে আপনার Google Apps Script Web App URL পেস্ট করুন:
     // উদাহরণ: const GOOGLE_SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycb.../exec";
     // =========================================================================
-    const GOOGLE_SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbxkceIDfNScMlmt0z-U1IXl5ylmsBolbRrGLykBLaNojGE7XxsDbvaWjhGijXZvNYiLOg/exec";
+    const GOOGLE_SCRIPT_WEBAPP_URL = "";
 
     document.getElementById('year').innerText = new Date().getFullYear();
 
@@ -2035,7 +2075,7 @@
       const hour = now.getHours();
       const dot = document.getElementById('status-dot');
       const txt = document.getElementById('status-text');
-      if (hour >= 16 && hour < 21) {
+      if (hour >= 10 && hour < 21) {
         dot.classList.remove('closed');
         txt.innerText = "Chamber Open Now (10 AM - 9 PM)";
       } else {
@@ -2335,10 +2375,13 @@
     let siteConfig = {
       chamberName: "Dental Care & Cure Center",
       adminEmail: "admin@dentalcare.com",
-      adminPassword: "",
       scriptApiUrl: GOOGLE_SCRIPT_WEBAPP_URL,
       googleReviewUrl: "https://www.google.com/maps",
-      noticeText: "📢 প্রতিদিন বিকাল ৪:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833",
+      themePrimary: "#0b4f9f",
+      themeDark: "#073670",
+      themeAccent: "#00b4d8",
+      themeBgLight: "#f4f8fc",
+      noticeText: "📢 প্রতিদিন সকাল ১০:০০ টা – রাত ৯:০০ টা পর্যন্ত রোগী দেখা হয় | সিরিয়ালের জন্য কল করুন: 01810338833",
       statYears: "14+",
       statPatients: "15,000+",
       whatsappUrl: "https://wa.me/8801810338833",
@@ -2352,7 +2395,7 @@
       galleryImages: "",
       address: "Shiromoni Bazar, Khanjahan Ali, Khulna (শিরোমনি বাজার, খানজাহান আলী, খুলনা)",
       phone: "01810338833",
-      hours: "Everyday: 4:00 PM – 9:00 PM (প্রতিদিন বিকাল ৪:০০ টা - রাত ৯:০০ টা)",
+      hours: "Everyday: 10:00 AM – 9:00 PM (প্রতিদিন সকাল ১০:০০ টা - রাত ৯:০০ টা)",
       departmentsJson: JSON.stringify(defaultDepartments),
       blogsJson: JSON.stringify(defaultBlogs),
       reviewsJson: JSON.stringify(defaultReviews4)
@@ -2557,11 +2600,47 @@
       });
       startSlider();
 
+      applyThemeColors(
+        siteConfig.themePrimary || "#0b4f9f",
+        siteConfig.themeDark || "#073670",
+        siteConfig.themeAccent || "#00b4d8",
+        siteConfig.themeBgLight || "#f4f8fc"
+      );
+
       renderDepartments();
       syncAppointmentDeptDropdown();
       renderBlogs();
       renderDepartmentWiseGallery();
       renderFooterReviews4();
+    }
+
+    function applyThemeColors(primary, dark, accent, bgLight) {
+      const root = document.documentElement;
+      root.style.setProperty('--primary', primary);
+      root.style.setProperty('--primary-dark', dark);
+      root.style.setProperty('--accent', accent);
+      root.style.setProperty('--bg-light', bgLight);
+      const topBar = document.querySelector('.top-notice-bar');
+      if (topBar) topBar.style.background = `linear-gradient(90deg, ${dark}, ${primary}, ${accent})`;
+      const footerEl = document.querySelector('footer');
+      if (footerEl) footerEl.style.background = dark;
+    }
+
+    function previewThemeColors() {
+      applyThemeColors(
+        document.getElementById('in-themePrimary').value,
+        document.getElementById('in-themeDark').value,
+        document.getElementById('in-themeAccent').value,
+        document.getElementById('in-themeBgLight').value
+      );
+    }
+
+    function applyThemePreset(primary, dark, accent, bgLight) {
+      document.getElementById('in-themePrimary').value = primary;
+      document.getElementById('in-themeDark').value = dark;
+      document.getElementById('in-themeAccent').value = accent;
+      document.getElementById('in-themeBgLight').value = bgLight;
+      applyThemeColors(primary, dark, accent, bgLight);
     }
 
     function renderFooterReviews4() {
@@ -2868,23 +2947,56 @@
     function toggleMenu() { document.getElementById('navLinks').classList.toggle('show'); }
     function closeMenu() { document.getElementById('navLinks').classList.remove('show'); }
 
-    // === Admin Login Gate (Email + Password Entered Twice) ===
+    // === Private Admin Security Gate (Zero Auto-Fill, SHA-256 + Backend Verification) ===
+    const DEFAULT_PASS_SHA256 = "e8e6c91ebb310dad32dedc3ed1f6a938bb698f1777f03f1e22668bed7b3eb2f1";
+    const DEFAULT_PIN_SHA256 = "6a95bbab63d587b596398c4bd7e91a132f24032d2007d107e5ea71967724b092";
+
+    async function sha256Hex(str) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    // Private Admin Access Triggers:
+    // 1. Dedicated admin.html page (redirects to index.html?admin=1)
+    // 2. Direct secret URL: index.html?admin=1
+    // 3. Keyboard shortcut: Ctrl + Shift + A
+    // 4. Triple-click on footer tagline
+    document.addEventListener('keydown', function(ev) {
+      if (ev.ctrlKey && ev.shiftKey && (ev.key === 'A' || ev.key === 'a')) {
+        ev.preventDefault();
+        openLoginModal();
+      }
+    });
+
+    (function setupSecretFooterTrigger() {
+      let clicks = 0;
+      let timer = null;
+      const el = document.getElementById('secret-admin-trigger');
+      if (el) {
+        el.addEventListener('click', function() {
+          clicks++;
+          clearTimeout(timer);
+          if (clicks >= 3) {
+            clicks = 0;
+            openLoginModal();
+          } else {
+            timer = setTimeout(() => { clicks = 0; }, 600);
+          }
+        });
+      }
+      if (new URLSearchParams(window.location.search).get('admin') === '1') {
+        setTimeout(openLoginModal, 350);
+      }
+    })();
+
     function openLoginModal() {
       document.getElementById('loginErrorBox').style.display = 'none';
       document.getElementById('loginErrorBox').innerText = '';
       document.getElementById('login-email').value = '';
       document.getElementById('login-pass1').value = '';
       document.getElementById('login-pass2').value = '';
+      document.getElementById('login-pin').value = '';
       document.getElementById('loginModal').style.display = 'flex';
-    }
-
-    function fillDemoCredentials() {
-      const mail = siteConfig.adminEmail || 'admin@dentalcare.com';
-      const pass = siteConfig.adminPassword || 'admin123';
-      document.getElementById('login-email').value = mail;
-      document.getElementById('login-pass1').value = pass;
-      document.getElementById('login-pass2').value = pass;
-      document.getElementById('loginErrorBox').style.display = 'none';
     }
 
     function closeLoginModal() { document.getElementById('loginModal').style.display = 'none'; }
@@ -2895,35 +3007,70 @@
       box.style.display = 'block';
     }
 
-    function verifyAdminLogin(e) {
+    async function verifyAdminLogin(e) {
       e.preventDefault();
       const emailInput = document.getElementById('login-email').value.trim().toLowerCase();
       const p1 = document.getElementById('login-pass1').value;
       const p2 = document.getElementById('login-pass2').value;
+      const pinInput = document.getElementById('login-pin').value.trim();
 
-      const expectedEmail = (siteConfig.adminEmail || 'admin@dentalcare.com').trim().toLowerCase();
-      const expectedPass = siteConfig.adminPassword || 'admin123';
-
-      if (emailInput !== expectedEmail) {
-        showLoginError('ইমেইল সঠিক নয়! সঠিক অ্যাডমিন ইমেইল লিখুন।');
-        return;
-      }
       if (p1 !== p2) {
         showLoginError('দুটি পাসওয়ার্ড এক নয়! ১ম ও ২য় উভয় ঘরে একই পাসওয়ার্ড দিন।');
         return;
       }
-      if (p1 !== expectedPass) {
-        showLoginError('পাসওয়ার্ড সঠিক নয়! আবার চেষ্টা করুন।');
+
+      const btn = document.getElementById('loginSubmitBtn');
+      const origTxt = btn.innerHTML;
+      btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Verifying Security...';
+      btn.disabled = true;
+
+      const candidateAuth = { email: emailInput, pass1: p1, pass2: p2, pin: pinInput };
+
+      const hasBackend = (typeof google !== 'undefined' && google.script) || Boolean(getActiveApiUrl());
+      if (hasBackend) {
+        const serverCheck = await callBackend('getAppointments', { authPayload: candidateAuth });
+        btn.innerHTML = origTxt;
+        btn.disabled = false;
+        if (!serverCheck || !serverCheck.success) {
+          showLoginError(serverCheck && serverCheck.message ? serverCheck.message : 'অ্যাক্সেস অনুমোদিত নয়!');
+          return;
+        }
+        verifiedAuth = Object.assign({ isAuthenticated: true }, candidateAuth);
+        closeLoginModal();
+        openAdminPanel();
         return;
       }
 
-      verifiedAuth = { email: emailInput, pass1: p1, pass2: p2, isAuthenticated: true };
+      const expectedEmail = (localStorage.getItem('dcc_admin_email') || siteConfig.adminEmail || 'admin@dentalcare.com').trim().toLowerCase();
+      const expectedPassHash = localStorage.getItem('dcc_admin_pass_hash') || DEFAULT_PASS_SHA256;
+      const expectedPinHash = localStorage.getItem('dcc_admin_pin_hash') || DEFAULT_PIN_SHA256;
+
+      const inputPassHash = await sha256Hex(p1);
+      const inputPinHash = await sha256Hex(pinInput);
+
+      btn.innerHTML = origTxt;
+      btn.disabled = false;
+
+      if (emailInput !== expectedEmail) {
+        showLoginError('ভুল ইমেইল! অনুমোদিত অ্যাডমিন ইমেইল দিন।');
+        return;
+      }
+      if (inputPassHash !== expectedPassHash) {
+        showLoginError('ভুল পাসওয়ার্ড! সঠিক অ্যাডমিন পাসওয়ার্ড দিন।');
+        return;
+      }
+      if (inputPinHash !== expectedPinHash) {
+        showLoginError('ভুল সিকিউরিটি PIN! সঠিক পিন দিন।');
+        return;
+      }
+
+      verifiedAuth = Object.assign({ isAuthenticated: true }, candidateAuth);
       closeLoginModal();
       openAdminPanel();
     }
 
     function logoutAdmin() {
-      verifiedAuth = { email: "", pass1: "", pass2: "", isAuthenticated: false };
+      verifiedAuth = { email: "", pass1: "", pass2: "", pin: "", isAuthenticated: false };
       closeAdmin();
     }
 
@@ -3001,8 +3148,13 @@
       document.getElementById('in-phone').value = siteConfig.phone;
       document.getElementById('in-hours').value = siteConfig.hours;
       document.getElementById('in-googleReviewUrl').value = siteConfig.googleReviewUrl || "https://www.google.com/maps";
+      document.getElementById('in-themePrimary').value = siteConfig.themePrimary || "#0b4f9f";
+      document.getElementById('in-themeDark').value = siteConfig.themeDark || "#073670";
+      document.getElementById('in-themeAccent').value = siteConfig.themeAccent || "#00b4d8";
+      document.getElementById('in-themeBgLight').value = siteConfig.themeBgLight || "#f4f8fc";
       document.getElementById('in-newEmail').value = "";
       document.getElementById('in-newPass').value = "";
+      document.getElementById('in-newPin').value = "";
 
       refreshAdminDeptDropdown();
       refreshAdminBlogDropdown();
@@ -3229,10 +3381,15 @@
       const updatedReviews4 = collectAdminReviews4();
       const newEmailVal = document.getElementById('in-newEmail').value.trim();
       const newPassVal = document.getElementById('in-newPass').value;
+      const newPinVal = document.getElementById('in-newPin').value.trim();
 
       const updatedData = {
         scriptApiUrl: apiUrlInput,
         googleReviewUrl: document.getElementById('in-googleReviewUrl').value.trim(),
+        themePrimary: document.getElementById('in-themePrimary').value,
+        themeDark: document.getElementById('in-themeDark').value,
+        themeAccent: document.getElementById('in-themeAccent').value,
+        themeBgLight: document.getElementById('in-themeBgLight').value,
         noticeText: document.getElementById('in-noticeText').value.trim(),
         statYears: document.getElementById('in-statYears').value.trim(),
         statPatients: document.getElementById('in-statPatients').value.trim(),
@@ -3251,13 +3408,15 @@
         departmentsJson: JSON.stringify(departmentsData),
         blogsJson: JSON.stringify(blogsData),
         reviewsJson: JSON.stringify(updatedReviews4),
-        newPassword: newPassVal
+        newPassword: newPassVal,
+        newPin: newPinVal
       };
 
       const authPayload = {
         email: verifiedAuth.email,
         pass1: verifiedAuth.pass1,
         pass2: verifiedAuth.pass2,
+        pin: verifiedAuth.pin,
         newEmail: newEmailVal
       };
 
@@ -3267,16 +3426,23 @@
       alert(res.message);
 
       if (res.success) {
+        delete updatedData.newPassword;
+        delete updatedData.newPin;
         siteConfig = Object.assign(siteConfig, updatedData);
         reviewsData = updatedReviews4;
         if (newEmailVal) {
           siteConfig.adminEmail = newEmailVal.toLowerCase();
+          localStorage.setItem('dcc_admin_email', newEmailVal.toLowerCase());
           verifiedAuth.email = newEmailVal.toLowerCase();
         }
         if (newPassVal) {
-          siteConfig.adminPassword = newPassVal;
+          localStorage.setItem('dcc_admin_pass_hash', await sha256Hex(newPassVal));
           verifiedAuth.pass1 = newPassVal;
           verifiedAuth.pass2 = newPassVal;
+        }
+        if (newPinVal) {
+          localStorage.setItem('dcc_admin_pin_hash', await sha256Hex(newPinVal));
+          verifiedAuth.pin = newPinVal;
         }
         renderSite();
         closeAdmin();
