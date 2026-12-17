@@ -1251,6 +1251,34 @@
     .admin-tab-pane { display: none; }
     .admin-tab-pane.active { display: block; }
 
+    .pass-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .pass-input-wrap input {
+      padding-right: 42px;
+    }
+
+    .toggle-eye-btn {
+      position: absolute;
+      right: 12px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 4px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .toggle-eye-btn:hover {
+      color: var(--primary);
+    }
+
     .form-group { margin-bottom: 14px; }
 
     .form-group label {
@@ -1770,23 +1798,52 @@
 
         <div class="form-group">
           <label><i class="fa-solid fa-key"></i> Password (1st Entry):</label>
-          <input type="password" id="login-pass1" autocomplete="new-password" required placeholder="Enter admin password">
+          <div class="pass-input-wrap">
+            <input type="password" id="login-pass1" autocomplete="new-password" required placeholder="Enter admin password">
+            <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('login-pass1', this)" title="Show / Hide Password">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
         </div>
 
         <div class="form-group">
           <label><i class="fa-solid fa-key"></i> Confirm Password (2nd Entry):</label>
-          <input type="password" id="login-pass2" autocomplete="new-password" required placeholder="Re-enter same password">
+          <div class="pass-input-wrap">
+            <input type="password" id="login-pass2" autocomplete="new-password" required placeholder="Re-enter same password">
+            <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('login-pass2', this)" title="Show / Hide Password">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
         </div>
 
         <div class="form-group">
           <label><i class="fa-solid fa-shield-halved"></i> Security PIN:</label>
-          <input type="password" id="login-pin" autocomplete="new-password" maxlength="8" required placeholder="Enter security PIN">
+          <div class="pass-input-wrap">
+            <input type="password" id="login-pin" autocomplete="new-password" maxlength="12" required placeholder="Enter security PIN">
+            <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('login-pin', this)" title="Show / Hide PIN">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
         </div>
 
         <button type="submit" id="loginSubmitBtn" class="btn-save">
           <i class="fa-solid fa-lock-open"></i> Authenticate & Open Admin Panel
         </button>
       </form>
+
+      <div style="margin-top:12px; text-align:center;">
+        <button type="button" onclick="toggleForgotBox()" style="background:none; border:none; color:var(--primary); font-size:0.83rem; font-weight:600; cursor:pointer; text-decoration:underline; font-family:inherit;">
+          পাসওয়ার্ড বা PIN ভুলে গেছেন? (Recovery / Reset Guide)
+        </button>
+        <div id="forgotHelpBox" style="display:none; margin-top:10px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:10px; padding:11px; text-align:left; font-size:0.8rem; color:var(--text-dark); line-height:1.55;">
+          <strong>কিভাবে রিসেট করবেন:</strong><br>
+          ১. <strong>Google Sheet যুক্ত থাকলে:</strong> আপনার Google Sheet-এর <code>Config</code> ট্যাবে গিয়ে <code>adminPassword</code> ও <code>adminPin</code> ঘরের মান সরাসরি পরিবর্তন করে দিন।<br>
+          ২. <strong>লোকাল ব্রাউজার মোডে থাকলে:</strong> নিচের বাটনে ক্লিক করলে লোকাল সেভ করা ক্রেডেনশিয়াল রিসেট হবে।<br>
+          <button type="button" onclick="resetLocalAdminCredentials()" style="margin-top:7px; background:#dc2626; color:#fff; border:none; padding:5px 10px; border-radius:6px; font-size:0.78rem; font-weight:600; cursor:pointer; font-family:inherit;">
+            Reset Local Browser Credentials
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -2031,10 +2088,41 @@
         </div>
       </div>
 
-      <!-- TAB 7: Security Credentials -->
+      <!-- TAB 7: Security Credentials (View Current with Eye Toggle + Update) -->
       <div id="tab-security" class="admin-tab-pane">
+        <div class="admin-section-box" style="background:#f0f9ff; border-color:#bae6fd;">
+          <h4><i class="fa-solid fa-eye" style="color:var(--primary);"></i> Current Active Admin Credentials (বর্তমান লগইন তথ্য দেখুন)</h4>
+          <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:12px;">
+            চোখ (<i class="fa-solid fa-eye"></i>) আইকনে ক্লিক করলে আপনার বর্তমান পাসওয়ার্ড ও PIN দেখতে পাবেন।
+          </p>
+          <div class="form-group">
+            <label>Current Admin Email:</label>
+            <input type="text" id="view-currEmail" readonly style="background:#e2e8f0; font-weight:600;">
+          </div>
+          <div class="form-row-2">
+            <div class="form-group" style="margin-bottom:0;">
+              <label>Current Password (বর্তমান পাসওয়ার্ড):</label>
+              <div class="pass-input-wrap">
+                <input type="password" id="view-currPass" readonly style="background:#e2e8f0; font-weight:600;">
+                <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('view-currPass', this)" title="Show / Hide Current Password">
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label>Current Security PIN (বর্তমান PIN):</label>
+              <div class="pass-input-wrap">
+                <input type="password" id="view-currPin" readonly style="background:#e2e8f0; font-weight:600;">
+                <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('view-currPin', this)" title="Show / Hide Current PIN">
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div class="admin-section-box" style="background:#fef2f2; border-color:#fecaca;">
-          <h4><i class="fa-solid fa-key" style="color:#b91c1c;"></i> Change Admin Email, Password or Security PIN</h4>
+          <h4><i class="fa-solid fa-key" style="color:#b91c1c;"></i> Change Admin Email, Password or Security PIN (নতুন সেট করুন)</h4>
           <div class="form-group">
             <label>New Admin Email (ঐচ্ছিক):</label>
             <input type="email" id="in-newEmail" placeholder="Leave blank to keep current">
@@ -2042,11 +2130,21 @@
           <div class="form-row-2">
             <div class="form-group" style="margin-bottom:0;">
               <label>New Password (ঐচ্ছিক):</label>
-              <input type="password" id="in-newPass" placeholder="Leave blank to keep current">
+              <div class="pass-input-wrap">
+                <input type="password" id="in-newPass" placeholder="Enter new easy password">
+                <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('in-newPass', this)" title="Show / Hide New Password">
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
             </div>
             <div class="form-group" style="margin-bottom:0;">
               <label>New Security PIN (ঐচ্ছিক):</label>
-              <input type="password" id="in-newPin" maxlength="8" placeholder="Leave blank to keep current">
+              <div class="pass-input-wrap">
+                <input type="password" id="in-newPin" maxlength="12" placeholder="Enter new PIN">
+                <button type="button" class="toggle-eye-btn" onclick="togglePassVisibility('in-newPin', this)" title="Show / Hide New PIN">
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -2989,6 +3087,33 @@
       }
     })();
 
+    function togglePassVisibility(inputId, btnEl) {
+      const inp = document.getElementById(inputId);
+      if (!inp) return;
+      const icon = btnEl.querySelector('i');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        if (icon) { icon.classList.remove('fa-eye'); icon.classList.add('fa-eye-slash'); }
+      } else {
+        inp.type = 'password';
+        if (icon) { icon.classList.remove('fa-eye-slash'); icon.classList.add('fa-eye'); }
+      }
+    }
+
+    function toggleForgotBox() {
+      const box = document.getElementById('forgotHelpBox');
+      if (box) box.style.display = (box.style.display === 'none' || !box.style.display) ? 'block' : 'none';
+    }
+
+    function resetLocalAdminCredentials() {
+      if (confirm('আপনি কি লোকাল ব্রাউজারে সেভ করা অ্যাডমিন ইমেইল, পাসওয়ার্ড ও PIN ডিফল্ট অবস্থায় রিসেট করতে চান?')) {
+        localStorage.removeItem('dcc_admin_email');
+        localStorage.removeItem('dcc_admin_pass_hash');
+        localStorage.removeItem('dcc_admin_pin_hash');
+        alert('লোকাল ক্রেডেনশিয়াল রিসেট হয়েছে! এখন ডিফল্ট Email, Password ও PIN দিয়ে লগইন করতে পারবেন।');
+      }
+    }
+
     function openLoginModal() {
       document.getElementById('loginErrorBox').style.display = 'none';
       document.getElementById('loginErrorBox').innerText = '';
@@ -3152,9 +3277,16 @@
       document.getElementById('in-themeDark').value = siteConfig.themeDark || "#073670";
       document.getElementById('in-themeAccent').value = siteConfig.themeAccent || "#00b4d8";
       document.getElementById('in-themeBgLight').value = siteConfig.themeBgLight || "#f4f8fc";
+      document.getElementById('view-currEmail').value = verifiedAuth.email || siteConfig.adminEmail || "";
+      document.getElementById('view-currPass').value = verifiedAuth.pass1 || "";
+      document.getElementById('view-currPass').type = "password";
+      document.getElementById('view-currPin').value = verifiedAuth.pin || "";
+      document.getElementById('view-currPin').type = "password";
       document.getElementById('in-newEmail').value = "";
       document.getElementById('in-newPass').value = "";
+      document.getElementById('in-newPass').type = "password";
       document.getElementById('in-newPin').value = "";
+      document.getElementById('in-newPin').type = "password";
 
       refreshAdminDeptDropdown();
       refreshAdminBlogDropdown();
@@ -3444,6 +3576,9 @@
           localStorage.setItem('dcc_admin_pin_hash', await sha256Hex(newPinVal));
           verifiedAuth.pin = newPinVal;
         }
+        document.getElementById('view-currEmail').value = verifiedAuth.email;
+        document.getElementById('view-currPass').value = verifiedAuth.pass1;
+        document.getElementById('view-currPin').value = verifiedAuth.pin;
         renderSite();
         closeAdmin();
       }
